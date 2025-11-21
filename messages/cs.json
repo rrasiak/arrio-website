@@ -1,0 +1,182 @@
+{
+  "Hero": {
+    "badge": "Platforma pro školy, nadace a komunity",
+    "title_line1": "Arrio — moderní žákovská",
+    "title_line2": "a interaktivní platforma",
+    "title_gradient": "vytvořená pro menší organizace",
+    "subtitle": "Jedno místo pro známky, úkoly, soubory, kalendář, zprávy a výkazy — v enterprise kvalitě a plném souladu s GDPR.",
+    "placeholder": "Váš e-mail pro novinky",
+    "cta": "Upozornit mě",
+    "spam_note": "Žádný spam. Odhlášení jedním kliknutím."
+  },
+  "Navigation": {
+    "features": "Funkce",
+    "roadmap": "Plán",
+    "pricing": "Ceník",
+    "login": "Přihlásit"
+  },
+  "TrustedBy": {
+    "label": "Bezpečnostní standardy a integrace",
+    "badges": {
+      "rodo": "Soulad s GDPR",
+      "encryption": "Šifrování AES-256",
+      "servers": "Servery v EU",
+      "uptime": "99.9% SLA Uptime",
+      "sso": "Integrace SSO",
+      "audit": "Bezpečnostní audit"
+    }
+  },
+  "TargetGroups": {
+    "title": "Kdo používá Arrio?",
+    "subtitle": "Cílíme na malé a střední instituce, které potřebují nástroje úrovně „enterprise“, ale v dostupném balení a ceně.",
+    "groups": {
+      "schools": {
+        "title": "Veřejné školy",
+        "desc": "Tradiční žákovská, docházka a vysvědčení.",
+        "f1": "Soulad s požadavky ministerstva",
+        "f2": "Rozvrh a suplování",
+        "f3": "Bezpečná komunikace"
+      },
+      "languages": {
+        "title": "Jazykové školy",
+        "desc": "Speciální moduly pro lektory, rodiče a děti.",
+        "f1": "Portál studenta s úkoly",
+        "f2": "Vyúčtování kurzů a permanentky",
+        "f3": "Zprávy o pokroku pro rodiče"
+      },
+      "ngo": {
+        "title": "Nadace a neziskovky",
+        "desc": "Správa dobrovolníků a projektů.",
+        "f1": "Databáze dobrovolníků",
+        "f2": "Vykazování grantů",
+        "f3": "Souhlasy a GDPR příjemců"
+      },
+      "companies": {
+        "title": "Firmy a L&D",
+        "desc": "Onboarding zaměstnanců a interní školení.",
+        "f1": "Školící cesty",
+        "f2": "Certifikáty a testy",
+        "f3": "Integrace HRIS"
+      }
+    }
+  },
+  "Modules": {
+    "title": "Konfigurovatelný panel Arrio",
+    "subtitle": "Zapněte jen ty moduly, které potřebujete. Vaše organizace nemusí platit za funkce, které nevyužívá.",
+    "list": {
+      "gradebook": { "label": "Elektronická žákovská", "desc": "Automatické vážené průměry, kategorie známek a plná historie." },
+      "attendance": { "label": "Docházka a plán", "desc": "Rychlá kontrola docházky, online omluvenky a suplování." },
+      "messages": { "label": "Komunikace (Chat)", "desc": "Rychlý chat s rodiči a skupinami (nahrazuje WhatsApp/Messenger)." },
+      "homework": { "label": "Úkoly a Práce", "desc": "Zadávání úkolů, odevzdávání souborů a známkování v jednom pohledu." },
+      "resources": { "label": "Knihovna souborů", "desc": "Sdílené výukové materiály, skripta a školní dokumenty." },
+      "mail": { "label": "Interní pošta", "desc": "Oficiální schránka pro formální korespondenci a úřední dopisy." },
+      "reports": { "label": "Reporty a Analytika", "desc": "Grafy pokroku, statistiky docházky a generování vysvědčení." }
+    }
+  },
+  "MobileApp": {
+    "badge": "Pro rodiče a žáky",
+    "title": "Škola ve vaší kapse",
+    "subtitle": "Plná kontrola nad vzděláváním z telefonu. Upozornění na známky, omluvenky jedním kliknutím a chat s učitelem. (Logistická aplikace bude zvlášť).",
+    "feature1": "Push notifikace (Známky, Poznámky)",
+    "feature2": "Odevzdání úkolů (Foto/PDF)",
+    "feature3": "Bezpečný chat s učiteli",
+    "btn_ios": "Stáhnout pro iOS",
+    "btn_android": "Získat na Android",
+    "Mockup": {
+        "header_hi": "Dobré ráno",
+        "header_title": "Tvoje pokroky",
+        "notif_title": "Nová známka",
+        "notif_desc": "Matematika: 1 (Test)",
+        "tasks_title": "Nadcházející úkoly",
+        "task1_title": "Dějepis: Prezentace",
+        "task1_time": "Zítra, 8:00",
+        "task2_title": "Angličtina: Slovíčka",
+        "task2_time": "Středa, 10:30"
+    }
+  },
+  "Pricing": {
+    "title": "Transparentní ceník",
+    "subtitle": "Vyberte si plán odpovídající velikosti vaší organizace. Žádné skryté náklady.",
+    "monthly": "/ měsíc",
+    "plans": {
+      "edu": { "name": "Vzdělávání & NGO", "price": "Individuálně", "desc": "Pro veřejné školy, nadace a spolky.", "f1": "Neomezeně žáků/příjemců", "f2": "Moduly Žákovská & Komunikace", "f3": "Prioritní podpora", "cta": "Poptat nabídku" },
+      "business": { "name": "Business", "price": "190 EUR", "desc": "Pro jazykové školy a školící firmy.", "f1": "Až 500 aktivních studentů", "f2": "Moduly: CRM, Permanentky, Kalendář", "f3": "Standardní SLA 99.5%", "cta": "Spustit trial" },
+      "enterprise": { "name": "Enterprise", "price": "Custom", "desc": "Pro korporace a velké sítě poboček.", "f1": "Dedikovaná instance (Private Cloud)", "f2": "Plné API a integrace SAP/ERP", "f3": "SLA 99.99% a dedikovaný manažer", "cta": "Kontaktovat obchod" }
+    }
+  },
+  "Onboarding": {
+    "title": "Jak vypadá implementace?",
+    "subtitle": "Chceme, aby přechod na Arrio byl hladký a bezpečný.",
+    "steps": {
+      "s1": { "period": "DEN 0", "title": "Analýza potřeb", "i1": "Analýza požadavků", "i2": "Mapování rolí", "i3": "Migrační plán" },
+      "s2": { "period": "DO 2 TÝDNŮ", "title": "Konfigurace", "i1": "Nastavení instance", "i2": "Import dat", "i3": "Start pilotu" },
+      "s3": { "period": "CCA 1 MĚSÍC", "title": "Start a Feedback", "i1": "Feedback týmu", "i2": "Ladění reportů", "i3": "Plné nasazení" }
+    }
+  },
+  "FAQ": {
+    "title": "Často kladené otázky",
+    "subtitle": "Žádný marketing, jen fakta.",
+    "q1": { "q": "Pro jak velké organizace je Arrio?", "a": "Od 50 do 2000 uživatelů." },
+    "q2": { "q": "Mohu začít pilotem?", "a": "Ano, to je doporučená cesta." },
+    "q3": { "q": "Otázky GDPR?", "a": "Plný soulad, servery v EU, DPA." },
+    "q4": { "q": "Integrace?", "a": "REST API, importy CSV/XLS." },
+    "q5": { "q": "Cenový model?", "a": "SaaS předplatné, slevy pro neziskovky." },
+    "cta": "Položit vlastní otázku"
+  },
+  "CTA": {
+    "title": "Připraveni na digitální transformaci?",
+    "subtitle": "Přidejte se k organizacím, které vyměnily stovky tabulek v Excelu za jeden systém.",
+    "btn_demo": "Rezervovat demo zdarma",
+    "btn_contact": "Napište nám",
+    "note": "Bez kreditní karty. 14 dní zdarma."
+  },
+  "Roadmap": {
+    "label": "Logistické moduly (Q2 2026)",
+    "title": "Arrio pro Dopravu a Spedici",
+    "subtitle": "Kompletní operační systém pro dopravní firmy. Od plánování PDF po vykládku.",
+    "c1": { "title": "GPS Mapa Flotily", "desc": "Živé sledování vozidel a historie tras." },
+    "c2": { "title": "Plánovač Zakázek", "desc": "Import PDF a přiřazení řidičům." },
+    "c3": { "title": "Interní Burza", "desc": "Pohled na dostupnost aut v pobočkách." },
+    "c4": { "title": "Systém Bran", "desc": "Avizace doručení a správa ramp." },
+    "c5": { "title": "Kalkulátor Nákladu", "desc": "Rychlé nacenění LDM a objemu." },
+    "c6": { "title": "Sklad (WMS)", "desc": "Jednoduchá evidence stavů a palet." }
+  },
+  "Contact": {
+    "title": "Kontakt",
+    "subtitle": "Jsme tu pro vás.",
+    "status_title": "Vytváříme struktury",
+    "status_desc": "V současné době vytváříme plné organizační struktury a týmy podpory.",
+    "soon": "Plný telefonický a kancelářský kontakt bude brzy k dispozici.",
+    "email_label": "Dočasný e-mailový kontakt:",
+    "btn_back": "Zpět"
+  },
+  "Legal": {
+    "privacy_title": "Zásady ochrany",
+    "terms_title": "Podmínky služby",
+    "updated": "Aktualizace: Listopad 2025",
+    "sections": {
+      "general": "Obecná ustanovení",
+      "data": "Osobní údaje a GDPR",
+      "cookies": "Soubory Cookies",
+      "contact": "Kontakt",
+      "admin_title": "Správce",
+      "admin_content": "Arrio Systems.",
+      "data_title": "Účel",
+      "data_content": "Poskytování SaaS.",
+      "security_title": "Bezpečnost",
+      "security_content": "SSL, AES-256.",
+      "rights_title": "Práva",
+      "rights_content": "Přístup, výmaz.",
+      "cookies_title": "Cookies",
+      "cookies_content": "Pro funkčnost webu."
+    },
+    "terms": {
+      "intro_title": "Úvod",
+      "intro_content": "Pravidla užití.",
+      "service_title": "Služby",
+      "service_content": "SaaS software.",
+      "resp_title": "Odpovědnost",
+      "resp_content": "SLA 99.5%."
+    }
+  }
+}

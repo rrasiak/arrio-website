@@ -1,0 +1,182 @@
+{
+  "Hero": {
+    "badge": "Platform for schools, foundations & communities",
+    "title_line1": "Arrio — modern gradebook",
+    "title_line2": "and interactive platform",
+    "title_gradient": "built for smaller organizations",
+    "subtitle": "One place for grades, tasks, files, calendar, messaging and reports — with enterprise quality and full GDPR compliance.",
+    "placeholder": "Your email for updates",
+    "cta": "Notify me",
+    "spam_note": "No spam. Unsubscribe with one click."
+  },
+  "Navigation": {
+    "features": "Features",
+    "roadmap": "Roadmap",
+    "pricing": "Pricing",
+    "login": "Log in"
+  },
+  "TrustedBy": {
+    "label": "Security standards & integrations",
+    "badges": {
+      "rodo": "GDPR Compliance",
+      "encryption": "AES-256 Encryption",
+      "servers": "Servers in EU",
+      "uptime": "99.9% SLA Uptime",
+      "sso": "SSO Integration",
+      "audit": "Security Audit"
+    }
+  },
+  "TargetGroups": {
+    "title": "How do organizations use Arrio?",
+    "subtitle": "We target small and mid-sized institutions that need 'enterprise' level tools but in an accessible package and price.",
+    "groups": {
+      "schools": {
+        "title": "Public Schools",
+        "desc": "Traditional gradebook, attendance, and certificates.",
+        "f1": "Ministry compliance",
+        "f2": "Lesson plans and substitutions",
+        "f3": "Secure communication"
+      },
+      "languages": {
+        "title": "Language Schools",
+        "desc": "Dedicated modules for tutors, parents, and kids.",
+        "f1": "Student portal with tasks",
+        "f2": "Course billing and passes",
+        "f3": "Progress reports for parents"
+      },
+      "ngo": {
+        "title": "Foundations & NGOs",
+        "desc": "Volunteer and project management.",
+        "f1": "Volunteer database",
+        "f2": "Grant reporting",
+        "f3": "Beneficiary consents & GDPR"
+      },
+      "companies": {
+        "title": "Companies & L&D",
+        "desc": "Employee onboarding and internal training.",
+        "f1": "Training paths",
+        "f2": "Certificates and tests",
+        "f3": "HRIS Integrations"
+      }
+    }
+  },
+  "Modules": {
+    "title": "Configurable Arrio Panel",
+    "subtitle": "Enable only the modules you need. Your organization shouldn't pay for features it doesn't use.",
+    "list": {
+      "gradebook": { "label": "Electronic Gradebook", "desc": "Automatic weighted averages, grade categories, weights, and full history." },
+      "attendance": { "label": "Attendance & Plan", "desc": "Quick attendance checks, online excuses, and substitutions." },
+      "messages": { "label": "Communication", "desc": "Chat with parents and groups without using private messengers." },
+      "homework": { "label": "Tasks & Assignments", "desc": "Sending tasks, submitting files, and grading in one view." },
+      "resources": { "label": "File Library", "desc": "Shared teaching materials, scripts, and school documents." },
+      "mail": { "label": "Internal Mail", "desc": "Official inbox for formal correspondence and official letters." },
+      "reports": { "label": "Reports & Analytics", "desc": "Progress charts, attendance statistics, and certificate generation." }
+    }
+  },
+  "MobileApp": {
+    "badge": "For Parents & Students",
+    "title": "Arrio App",
+    "subtitle": "Mobile command center for schools, foundations, and language schools. (Note: A separate app for Logistics is coming in 2026).",
+    "feature1": "Push Notifications (Grades, Changes)",
+    "feature2": "Parent & Student Progress View",
+    "feature3": "Quick Contact with Staff/Tutors",
+    "btn_ios": "Download for iOS",
+    "btn_android": "Get on Android",
+  "Mockup": {
+        "header_hi": "Good Morning",
+        "header_title": "Your Progress",
+        "notif_title": "New Grade",
+        "notif_desc": "Math: A (Exam)",
+        "tasks_title": "Upcoming Tasks",
+        "task1_title": "History: Presentation",
+        "task1_time": "Tomorrow, 8:00 AM",
+        "task2_title": "English: Vocabulary",
+        "task2_time": "Wednesday, 10:30 AM"
+    }
+  },
+  "Pricing": {
+    "title": "Transparent Pricing",
+    "subtitle": "Choose a plan that fits your organization's scale. No hidden costs.",
+    "monthly": "/ monthly",
+    "plans": {
+      "edu": { "name": "Education & NGO", "price": "Custom", "desc": "For public schools, foundations, and associations.", "f1": "Unlimited students/beneficiaries", "f2": "Gradebook & Communication Modules", "f3": "Priority implementation support", "cta": "Ask for offer" },
+      "business": { "name": "Business", "price": "190 EUR", "desc": "For language schools and training companies.", "f1": "Up to 500 active students", "f2": "Modules: CRM, Passes, Calendar", "f3": "Standard SLA 99.5%", "cta": "Start free trial" },
+      "enterprise": { "name": "Enterprise", "price": "Custom", "desc": "For corporations and large facility networks.", "f1": "Dedicated instance (Private Cloud)", "f2": "Full API and SAP/ERP integrations", "f3": "SLA 99.99% and dedicated manager", "cta": "Contact Sales" }
+    }
+  },
+  "Onboarding": {
+    "title": "How does onboarding look?",
+    "subtitle": "We want the transition to Arrio to be smooth and secure.",
+    "steps": {
+      "s1": { "period": "DAY 0", "title": "Needs Analysis", "i1": "Requirements analysis", "i2": "Role mapping", "i3": "Migration plan" },
+      "s2": { "period": "UP TO 2 WEEKS", "title": "Configuration", "i1": "Instance setup", "i2": "Data import", "i3": "Pilot start" },
+      "s3": { "period": "APPROX 1 MONTH", "title": "Launch & Feedback", "i1": "Team feedback", "i2": "Report tuning", "i3": "Full rollout" }
+    }
+  },
+  "FAQ": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "No marketing, just facts.",
+    "q1": { "q": "How large organizations is Arrio for?", "a": "From 50 to 2000 users." },
+    "q2": { "q": "Can I start with a pilot?", "a": "Yes, this is the recommended path." },
+    "q3": { "q": "GDPR issues?", "a": "Full compliance, servers in EU, DPA." },
+    "q4": { "q": "Integrations?", "a": "REST API, CSV/XLS imports." },
+    "q5": { "q": "Pricing model?", "a": "SaaS subscription, discounts for NGOs." },
+    "cta": "Ask your own question"
+  },
+  "CTA": {
+    "title": "Ready for digital transformation?",
+    "subtitle": "Join organizations that switched from hundreds of Excel sheets to one system.",
+    "btn_demo": "Book free demo",
+    "btn_contact": "Contact us",
+    "note": "No credit card required. 14 days free."
+  },
+  "Roadmap": {
+    "label": "Logistics Modules (Q2 2026)",
+    "title": "Arrio for Transport & Forwarding",
+    "subtitle": "Complete operating system for transport companies. From PDF planning to warehouse unloading.",
+    "c1": { "title": "Fleet GPS Map", "desc": "Live vehicle tracking and route history." },
+    "c2": { "title": "Order Planner", "desc": "PDF Import and driver assignment." },
+    "c3": { "title": "Internal Exchange", "desc": "Branch vehicle availability view." },
+    "c4": { "title": "Gate System", "desc": "Delivery notification and ramp management." },
+    "c5": { "title": "Freight Calculator", "desc": "Quick LDM and volume pricing." },
+    "c6": { "title": "Warehouse (WMS)", "desc": "Simple stock and pallet tracking." }
+  },
+  "Contact": {
+    "title": "Contact Us",
+    "subtitle": "We are here for you.",
+    "status_title": "Building Structures",
+    "status_desc": "We are currently establishing full support structures.",
+    "soon": "Full contact details coming soon.",
+    "email_label": "Temporary email:",
+    "btn_back": "Back to Home"
+  },
+  "Legal": {
+    "privacy_title": "Privacy Policy",
+    "terms_title": "Terms of Service",
+    "updated": "Last updated: November 2025",
+    "sections": {
+      "general": "General Provisions",
+      "data": "Personal Data & GDPR",
+      "cookies": "Cookies",
+      "contact": "Contact",
+      "admin_title": "Data Controller",
+      "admin_content": "Arrio Systems is the controller.",
+      "data_title": "Processing Purpose",
+      "data_content": "SaaS service delivery.",
+      "security_title": "Security",
+      "security_content": "SSL and AES-256 encryption.",
+      "rights_title": "Rights",
+      "rights_content": "Access, edit, delete data.",
+      "cookies_title": "Cookies",
+      "cookies_content": "We use cookies for service operation."
+    },
+    "terms": {
+      "intro_title": "Introduction",
+      "intro_content": "Rules of use.",
+      "service_title": "Services",
+      "service_content": "SaaS software provision.",
+      "resp_title": "Liability",
+      "resp_content": "99.5% SLA guarantee."
+    }
+  }
+}

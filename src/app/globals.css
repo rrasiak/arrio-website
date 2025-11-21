@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* === LIGHT MODE (Sharper & Crisper) === */
+    --background: 0 0% 100%; /* Czysta biel */
+    --foreground: 222 47% 11%; /* Ciemny granat (zamiast czerni) dla tekstów */
+    
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+ 
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+ 
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+ 
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+ 
+    /* ZMIANA TUTAJ: Ciemniejszy szary dla lepszej czytelności ikon */
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215 25% 40%; /* Było zbyt jasne, teraz jest stalowe */
+ 
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+ 
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* ZMIANA TUTAJ: Nieco mocniejsze ramki w trybie jasnym */
+    --border: 214 32% 91%;
+    --input: 214 32% 85%; /* Ciemniejszy border inputa */
+    --ring: 221.2 83.2% 53.3%;
+ 
+    --radius: 0.75rem;
+  }
+ 
+  .dark {
+    /* === DARK MODE === */
+    --background: 224 71% 4%; 
+    --foreground: 210 40% 98%;
+ 
+    --card: 224 71% 6%; 
+    --card-foreground: 210 40% 98%;
+ 
+    --popover: 224 71% 6%;
+    --popover-foreground: 210 40% 98%;
+ 
+    --primary: 217 91% 60%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+ 
+    --secondary: 217 32% 17%;
+    --secondary-foreground: 210 40% 98%;
+ 
+    --muted: 217 32% 17%;
+    --muted-foreground: 215 20% 65%;
+ 
+    --accent: 217 32% 17%;
+    --accent-foreground: 210 40% 98%;
+ 
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+ 
+    --border: 217 32% 12%; 
+    --input: 217 32% 17%;
+    --ring: 224 76% 48%;
+  }
+}
+ 
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+    border-style: solid;
+    border-width: 0;
+  }
+  
+  body {
+    /* ZMIANA: Używamy standardowego CSS zamiast @apply, żeby uniknąć błędu */
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    
+    /* Subtelny gradient w tle */
+    background-image: radial-gradient(
+      circle at top center, 
+      hsl(var(--primary) / 0.05) 0%, 
+      hsl(var(--background)) 60%
+    );
+    background-attachment: fixed;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Działające klasy utility dla typografii */
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    letter-spacing: -0.025em;
+  }
+}
+
+@layer utilities {
+  .bg-grid-pattern {
+    background-size: 40px 40px;
+    background-image: 
+      linear-gradient(to right, hsl(var(--border) / 0.3) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--border) / 0.3) 1px, transparent 1px);
+    mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+  }
+  
+  /* Ponieważ @apply może robić problemy w utilities, definiujemy to klasycznie */
+  .glass-card {
+    background-color: hsl(var(--card) / 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid hsl(0 0% 100% / 0.05);
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  }
+}

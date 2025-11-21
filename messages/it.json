@@ -1,0 +1,182 @@
+{
+  "Hero": {
+    "badge": "Piattaforma per scuole, fondazioni e comunità",
+    "title_line1": "Arrio — registro moderno",
+    "title_line2": "e piattaforma interattiva",
+    "title_gradient": "creata per organizzazioni minori",
+    "subtitle": "Un unico posto per voti, compiti, file, calendario, messaggi e report — con qualità enterprise e piena conformità GDPR.",
+    "placeholder": "La tua email per aggiornamenti",
+    "cta": "Avvisami",
+    "spam_note": "Niente spam. Disiscrizione con un clic."
+  },
+  "Navigation": {
+    "features": "Funzioni",
+    "roadmap": "Roadmap",
+    "pricing": "Prezzi",
+    "login": "Accedi"
+  },
+  "TrustedBy": {
+    "label": "Standard di sicurezza e integrazioni",
+    "badges": {
+      "rodo": "Conformità GDPR",
+      "encryption": "Crittografia AES-256",
+      "servers": "Server in UE",
+      "uptime": "99.9% SLA Uptime",
+      "sso": "Integrazione SSO",
+      "audit": "Audit di sicurezza"
+    }
+  },
+  "TargetGroups": {
+    "title": "Chi usa Arrio?",
+    "subtitle": "Ci rivolgiamo a piccole e medie istituzioni che necessitano di strumenti 'enterprise' ma a un prezzo accessibile.",
+    "groups": {
+      "schools": {
+        "title": "Scuole Pubbliche",
+        "desc": "Registro tradizionale, presenze e pagelle.",
+        "f1": "Conformità ministeriale",
+        "f2": "Orari e supplenze",
+        "f3": "Comunicazione sicura"
+      },
+      "languages": {
+        "title": "Scuole di Lingue",
+        "desc": "Moduli dedicati per tutor, genitori e bambini.",
+        "f1": "Portale studente con compiti",
+        "f2": "Fatturazione corsi e pass",
+        "f3": "Report progressi per genitori"
+      },
+      "ngo": {
+        "title": "Fondazioni e ONG",
+        "desc": "Gestione volontari e progetti.",
+        "f1": "Database volontari",
+        "f2": "Report sovvenzioni",
+        "f3": "Consensi e GDPR beneficiari"
+      },
+      "companies": {
+        "title": "Aziende e L&D",
+        "desc": "Onboarding dipendenti e formazione interna.",
+        "f1": "Percorsi formativi",
+        "f2": "Certificati e test",
+        "f3": "Integrazioni HRIS"
+      }
+    }
+  },
+  "Modules": {
+    "title": "Pannello Arrio Configurabile",
+    "subtitle": "Attiva solo i moduli che ti servono. La tua organizzazione non dovrebbe pagare per funzioni che non usa.",
+    "list": {
+      "gradebook": { "label": "Registro Elettronico", "desc": "Medie ponderate automatiche, categorie voti e cronologia completa." },
+      "attendance": { "label": "Presenze e Piano", "desc": "Controllo rapido presenze, giustificazioni online e supplenze." },
+      "messages": { "label": "Comunicazione (Chat)", "desc": "Chat rapida con genitori e gruppi (sostituisce WhatsApp/Messenger)." },
+      "homework": { "label": "Compiti e Lavori", "desc": "Invio compiti, consegna file e valutazioni in un'unica vista." },
+      "resources": { "label": "Libreria File", "desc": "Materiali didattici condivisi, dispense e documenti scolastici." },
+      "mail": { "label": "Posta Interna", "desc": "Casella ufficiale per corrispondenza formale e lettere." },
+      "reports": { "label": "Report e Analisi", "desc": "Grafici progressi, statistiche presenze e generazione pagelle." }
+    }
+  },
+  "MobileApp": {
+    "badge": "Per Genitori e Studenti",
+    "title": "La scuola in tasca",
+    "subtitle": "Controllo completo dell'istruzione dal telefono. Notifiche voti, giustificazioni con un clic e chat docenti. (App Logistica a parte).",
+    "feature1": "Notifiche Push (Voti, Note)",
+    "feature2": "Invio Compiti (Foto/PDF)",
+    "feature3": "Chat Sicura con Insegnanti",
+    "btn_ios": "Scarica per iOS",
+    "btn_android": "Scarica per Android",
+    "Mockup": {
+        "header_hi": "Buongiorno",
+        "header_title": "I tuoi progressi",
+        "notif_title": "Nuovo voto",
+        "notif_desc": "Matematica: 9 (Verifica)",
+        "tasks_title": "Compiti in arrivo",
+        "task1_title": "Storia: Presentazione",
+        "task1_time": "Domani, 8:00",
+        "task2_title": "Inglese: Vocaboli",
+        "task2_time": "Mercoledì, 10:30"
+    }
+  },
+  "Pricing": {
+    "title": "Prezzi Trasparenti",
+    "subtitle": "Scegli un piano adatto alla tua organizzazione. Nessun costo nascosto.",
+    "monthly": "/ mese",
+    "plans": {
+      "edu": { "name": "Istruzione & ONG", "price": "Su misura", "desc": "Per scuole pubbliche, fondazioni e associazioni.", "f1": "Studenti/beneficiari illimitati", "f2": "Moduli Registro & Comms", "f3": "Supporto prioritario", "cta": "Richiedi offerta" },
+      "business": { "name": "Business", "price": "190 EUR", "desc": "Per scuole di lingue e aziende di formazione.", "f1": "Fino a 500 studenti attivi", "f2": "Moduli: CRM, Pass, Calendario", "f3": "SLA Standard 99.5%", "cta": "Prova gratuita" },
+      "enterprise": { "name": "Enterprise", "price": "Custom", "desc": "Per grandi aziende e reti.", "f1": "Istanza dedicata (Private Cloud)", "f2": "API completa e integrazioni SAP", "f3": "SLA 99.99% e manager dedicato", "cta": "Contatta vendite" }
+    }
+  },
+  "Onboarding": {
+    "title": "Come funziona l'implementazione?",
+    "subtitle": "Vogliamo che il passaggio ad Arrio sia fluido e sicuro.",
+    "steps": {
+      "s1": { "period": "GIORNO 0", "title": "Analisi Bisogni", "i1": "Analisi requisiti", "i2": "Mappatura ruoli", "i3": "Piano migrazione" },
+      "s2": { "period": "2 SETTIMANE", "title": "Configurazione", "i1": "Setup istanza", "i2": "Import dati", "i3": "Avvio pilota" },
+      "s3": { "period": "CIRCA 1 MESE", "title": "Lancio e Feedback", "i1": "Feedback team", "i2": "Tuning report", "i3": "Rollout completo" }
+    }
+  },
+  "FAQ": {
+    "title": "Domande Frequenti",
+    "subtitle": "Niente marketing, solo fatti.",
+    "q1": { "q": "Quanto è grande l'organizzazione ideale?", "a": "Da 50 a 2000 utenti." },
+    "q2": { "q": "Posso iniziare con un pilota?", "a": "Sì, è la via raccomandata." },
+    "q3": { "q": "Questioni GDPR?", "a": "Piena conformità, server in UE, DPA." },
+    "q4": { "q": "Integrazioni?", "a": "REST API, import CSV/XLS." },
+    "q5": { "q": "Modello di prezzo?", "a": "Abbonamento SaaS, sconti per ONG." },
+    "cta": "Fai una domanda"
+  },
+  "CTA": {
+    "title": "Pronto per la trasformazione digitale?",
+    "subtitle": "Unisciti alle organizzazioni che hanno scambiato centinaia di fogli Excel per un unico sistema.",
+    "btn_demo": "Prenota demo",
+    "btn_contact": "Scrivici",
+    "note": "Nessuna carta di credito. 14 giorni gratis."
+  },
+  "Roadmap": {
+    "label": "Moduli Logistici (Q2 2026)",
+    "title": "Arrio per Trasporti",
+    "subtitle": "Sistema operativo completo per aziende di trasporto. Dalla pianificazione PDF allo scarico.",
+    "c1": { "title": "Mappa Flotta GPS", "desc": "Tracciamento veicoli live e storico percorsi." },
+    "c2": { "title": "Pianificatore Ordini", "desc": "Import PDF e assegnazione autisti." },
+    "c3": { "title": "Borsa Interna", "desc": "Vista disponibilità veicoli filiali." },
+    "c4": { "title": "Sistema Gate", "desc": "Avviso consegna e gestione rampe." },
+    "c5": { "title": "Calcolatore Merci", "desc": "Prezzi rapidi LDM e volume." },
+    "c6": { "title": "Magazzino (WMS)", "desc": "Semplice tracciamento stock e pallet." }
+  },
+  "Contact": {
+    "title": "Contatti",
+    "subtitle": "Siamo qui per te.",
+    "status_title": "Creazione strutture",
+    "status_desc": "Attualmente stiamo creando le strutture organizzative complete e i team di supporto.",
+    "soon": "Contatto telefonico e ufficio presto disponibili.",
+    "email_label": "Contatto email temporaneo:",
+    "btn_back": "Indietro"
+  },
+  "Legal": {
+    "privacy_title": "Privacy Policy",
+    "terms_title": "Termini e Condizioni",
+    "updated": "Ultimo aggiornamento: Novembre 2025",
+    "sections": {
+      "general": "Disposizioni generali",
+      "data": "Dati personali & GDPR",
+      "cookies": "Cookie",
+      "contact": "Contatti",
+      "admin_title": "Titolare",
+      "admin_content": "Arrio Systems.",
+      "data_title": "Scopo",
+      "data_content": "SaaS.",
+      "security_title": "Sicurezza",
+      "security_content": "SSL, AES.",
+      "rights_title": "Diritti",
+      "rights_content": "Accesso, cancellazione.",
+      "cookies_title": "Cookies",
+      "cookies_content": "Uso cookies."
+    },
+    "terms": {
+      "intro_title": "Intro",
+      "intro_content": "Regole.",
+      "service_title": "Servizio",
+      "service_content": "Software SaaS.",
+      "resp_title": "Responsabilità",
+      "resp_content": "SLA 99.5%."
+    }
+  }
+}

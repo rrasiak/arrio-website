@@ -1,0 +1,182 @@
+{
+  "Hero": {
+    "badge": "Plateforme pour écoles, fondations & communautés",
+    "title_line1": "Arrio — carnet de notes moderne",
+    "title_line2": "et plateforme interactive",
+    "title_gradient": "conçue pour les petites organisations",
+    "subtitle": "Un seul endroit pour les notes, tâches, fichiers, calendrier, messagerie et rapports — avec une qualité entreprise et conformité RGPD.",
+    "placeholder": "Votre e-mail pour les mises à jour",
+    "cta": "M'avertir",
+    "spam_note": "Pas de spam. Désabonnement en un clic."
+  },
+  "Navigation": {
+    "features": "Fonctionnalités",
+    "roadmap": "Feuille de route",
+    "pricing": "Tarifs",
+    "login": "Connexion"
+  },
+  "TrustedBy": {
+    "label": "Normes de sécurité et intégrations",
+    "badges": {
+      "rodo": "Conformité RGPD",
+      "encryption": "Chiffrement AES-256",
+      "servers": "Serveurs en UE",
+      "uptime": "Disponibilité 99.9%",
+      "sso": "Intégration SSO",
+      "audit": "Audit de sécurité"
+    }
+  },
+  "TargetGroups": {
+    "title": "Qui utilise Arrio ?",
+    "subtitle": "Nous ciblons les petites et moyennes institutions qui ont besoin d'outils de niveau « entreprise » à un prix accessible.",
+    "groups": {
+      "schools": {
+        "title": "Écoles publiques",
+        "desc": "Carnet de notes traditionnel, présence et bulletins.",
+        "f1": "Conformité ministérielle",
+        "f2": "Emplois du temps et remplacements",
+        "f3": "Communication sécurisée"
+      },
+      "languages": {
+        "title": "Écoles de langues",
+        "desc": "Modules dédiés pour professeurs, parents et enfants.",
+        "f1": "Portail étudiant avec tâches",
+        "f2": "Facturation des cours et forfaits",
+        "f3": "Rapports de progrès"
+      },
+      "ngo": {
+        "title": "Fondations & ONG",
+        "desc": "Gestion des bénévoles et des projets.",
+        "f1": "Base de données bénévoles",
+        "f2": "Rapports de subventions",
+        "f3": "Consentements & RGPD"
+      },
+      "companies": {
+        "title": "Entreprises & Formation",
+        "desc": "Intégration des employés et formation interne.",
+        "f1": "Parcours de formation",
+        "f2": "Certificats et tests",
+        "f3": "Intégrations SIRH"
+      }
+    }
+  },
+  "Modules": {
+    "title": "Panneau Arrio Configurable",
+    "subtitle": "Activez uniquement les modules dont vous avez besoin. Votre organisation ne devrait pas payer pour des fonctions inutilisées.",
+    "list": {
+      "gradebook": { "label": "Carnet de notes électronique", "desc": "Moyennes pondérées automatiques, catégories et historique complet." },
+      "attendance": { "label": "Présence et Plan", "desc": "Contrôle rapide des présences, excuses en ligne et remplacements." },
+      "messages": { "label": "Communication (Chat)", "desc": "Chat rapide avec parents et groupes (remplace WhatsApp/Messenger)." },
+      "homework": { "label": "Devoirs et Tâches", "desc": "Envoi de devoirs, soumission de fichiers et notation en une vue." },
+      "resources": { "label": "Bibliothèque de fichiers", "desc": "Matériel pédagogique partagé, scripts et documents scolaires." },
+      "mail": { "label": "Courrier Interne", "desc": "Boîte de réception officielle pour la correspondance formelle." },
+      "reports": { "label": "Rapports et Analyses", "desc": "Graphiques de progression, statistiques de présence et certificats." }
+    }
+  },
+  "MobileApp": {
+    "badge": "Pour Parents & Élèves",
+    "title": "L'école dans votre poche",
+    "subtitle": "Contrôle total de l'éducation depuis le téléphone. Notifications de notes, excuses en un clic et chat prof. (App Logistique à venir séparément).",
+    "feature1": "Notifications Push (Notes, Remarques)",
+    "feature2": "Soumettre des devoirs (Photo/PDF)",
+    "feature3": "Chat sécurisé avec les enseignants",
+    "btn_ios": "Télécharger pour iOS",
+    "btn_android": "Obtenir sur Android",
+    "Mockup": {
+        "header_hi": "Bonjour",
+        "header_title": "Vos Progrès",
+        "notif_title": "Nouvelle note",
+        "notif_desc": "Maths : 18/20 (Contrôle)",
+        "tasks_title": "Tâches à venir",
+        "task1_title": "Histoire : Exposé",
+        "task1_time": "Demain, 8:00",
+        "task2_title": "Anglais : Vocabulaire",
+        "task2_time": "Mercredi, 10:30"
+    }
+  },
+  "Pricing": {
+    "title": "Tarification Transparente",
+    "subtitle": "Choisissez un plan adapté à la taille de votre organisation. Pas de coûts cachés.",
+    "monthly": "/ mois",
+    "plans": {
+      "edu": { "name": "Éducation & ONG", "price": "Sur mesure", "desc": "Pour écoles publiques, fondations et associations.", "f1": "Élèves/bénéficiaires illimités", "f2": "Modules Notes & Comms", "f3": "Support prioritaire", "cta": "Demander une offre" },
+      "business": { "name": "Business", "price": "190 EUR", "desc": "Pour écoles de langues et entreprises de formation.", "f1": "Jusqu'à 500 étudiants actifs", "f2": "Modules: CRM, Forfaits, Calendrier", "f3": "SLA Standard 99.5%", "cta": "Essai gratuit" },
+      "enterprise": { "name": "Enterprise", "price": "Sur mesure", "desc": "Pour grandes entreprises et réseaux.", "f1": "Instance dédiée (Cloud Privé)", "f2": "API complète et intégrations SAP", "f3": "SLA 99.99% et gestionnaire dédié", "cta": "Contacter les ventes" }
+    }
+  },
+  "Onboarding": {
+    "title": "À quoi ressemble le déploiement ?",
+    "subtitle": "Nous voulons que la transition vers Arrio soit fluide et sécurisée.",
+    "steps": {
+      "s1": { "period": "JOUR 0", "title": "Analyse des besoins", "i1": "Analyse des requis", "i2": "Cartographie des rôles", "i3": "Plan de migration" },
+      "s2": { "period": "JUSQU'À 2 SEMAINES", "title": "Configuration", "i1": "Configuration instance", "i2": "Import des données", "i3": "Début pilote" },
+      "s3": { "period": "ENVIRON 1 MOIS", "title": "Lancement & Feedback", "i1": "Retour équipe", "i2": "Réglage rapports", "i3": "Déploiement complet" }
+    }
+  },
+  "FAQ": {
+    "title": "Questions Fréquentes",
+    "subtitle": "Pas de marketing, juste des faits.",
+    "q1": { "q": "Quelle taille d'organisation ?", "a": "De 50 à 2000 utilisateurs." },
+    "q2": { "q": "Puis-je commencer par un pilote ?", "a": "Oui, c'est la voie recommandée." },
+    "q3": { "q": "Questions RGPD ?", "a": "Conformité totale, serveurs UE, DPA." },
+    "q4": { "q": "Intégrations ?", "a": "API REST, imports CSV/XLS." },
+    "q5": { "q": "Modèle de prix ?", "a": "Abonnement SaaS, remises ONG." },
+    "cta": "Poser votre question"
+  },
+  "CTA": {
+    "title": "Prêt pour la transformation numérique ?",
+    "subtitle": "Rejoignez les organisations qui ont échangé des centaines de feuilles Excel contre un système.",
+    "btn_demo": "Réserver une démo",
+    "btn_contact": "Contactez-nous",
+    "note": "Pas de carte de crédit requise. 14 jours gratuits."
+  },
+  "Roadmap": {
+    "label": "Modules Logistiques (Q2 2026)",
+    "title": "Arrio pour Transport & Expédition",
+    "subtitle": "Système d'exploitation complet pour transporteurs. De la planification PDF au déchargement.",
+    "c1": { "title": "Carte Flotte GPS", "desc": "Suivi véhicule en direct et historique." },
+    "c2": { "title": "Planificateur", "desc": "Import PDF et affectation chauffeur." },
+    "c3": { "title": "Bourse Interne", "desc": "Vue disponibilité véhicules agences." },
+    "c4": { "title": "Système de Porte", "desc": "Avis de livraison et gestion des quais." },
+    "c5": { "title": "Calculateur Fret", "desc": "Tarification rapide LDM et volume." },
+    "c6": { "title": "Entrepôt (WMS)", "desc": "Suivi simple des stocks et palettes." }
+  },
+  "Contact": {
+    "title": "Contact",
+    "subtitle": "Nous sommes là pour vous.",
+    "status_title": "Création de structures",
+    "status_desc": "Nous sommes actuellement en train de créer des structures organisationnelles complètes.",
+    "soon": "Contact téléphonique bientôt disponible.",
+    "email_label": "Contact e-mail temporaire :",
+    "btn_back": "Retour"
+  },
+  "Legal": {
+    "privacy_title": "Politique de Confidentialité",
+    "terms_title": "Conditions Générales",
+    "updated": "Dernière mise à jour : Novembre 2025",
+    "sections": {
+      "general": "Généralités",
+      "data": "Données & RGPD",
+      "cookies": "Cookies",
+      "contact": "Contact",
+      "admin_title": "Responsable",
+      "admin_content": "Arrio Systems.",
+      "data_title": "But",
+      "data_content": "Service SaaS.",
+      "security_title": "Sécurité",
+      "security_content": "SSL, AES-256.",
+      "rights_title": "Droits",
+      "rights_content": "Accès, modification.",
+      "cookies_title": "Cookies",
+      "cookies_content": "Utilisés pour le service."
+    },
+    "terms": {
+      "intro_title": "Intro",
+      "intro_content": "Règles d'utilisation.",
+      "service_title": "Service",
+      "service_content": "Logiciel SaaS.",
+      "resp_title": "Responsabilité",
+      "resp_content": "SLA 99.5%."
+    }
+  }
+}

@@ -1,7 +1,12 @@
+import createNextIntlPlugin from 'next-intl/plugin';
 import type { NextConfig } from "next";
 
+// Tworzymy plugin wskazując na nasz plik konfiguracyjny
+const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
+
 const nextConfig: NextConfig = {
-  /* config options here */
+  /* Opcje configu */
 };
 
-export default nextConfig;
+// Eksportujemy config owinięty w plugin
+export default withNextIntl(nextConfig);
