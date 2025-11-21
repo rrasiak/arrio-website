@@ -4,9 +4,10 @@ import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useTranslations } from "next-intl";
-import { Button } from "@/components/ui/button"; // Upewnij się, że ten import jest poprawny
+// KLUCZOWE: Import w klamrach
+import { Button } from "@/components/ui/button"; 
 
-export function FAQ() { // <--- MUSI BYĆ export function FAQ
+export function FAQ() {
   const t = useTranslations("FAQ");
   const [openIndex, setOpenIndex] = useState<number | null>(0);
   
@@ -64,7 +65,7 @@ export function FAQ() { // <--- MUSI BYĆ export function FAQ
         </div>
 
         <div className="mt-12 text-center">
-           {/* Teraz ten variant="outline" zadziała, bo naprawiliśmy Button.tsx */}
+           {/* Tu używamy wariantu outline, który zdefiniowaliśmy w Button.tsx */}
            <Button variant="outline" className="bg-background hover:bg-secondary text-foreground border-input">
             {t("cta")}
            </Button>
