@@ -4,15 +4,15 @@
 
 @layer base {
   :root {
-    /* === LIGHT MODE (Sharper & Crisper) === */
-    --background: 0 0% 100%; /* Czysta biel */
-    --foreground: 222 47% 11%; /* Ciemny granat (zamiast czerni) dla tekstów */
+    /* === LIGHT MODE === */
+    --background: 0 0% 100%;
+    --foreground: 224 71% 4%;
     
     --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
+    --card-foreground: 224 71% 4%;
  
     --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
+    --popover-foreground: 224 71% 4%;
  
     --primary: 221.2 83.2% 53.3%;
     --primary-foreground: 210 40% 98%;
@@ -20,9 +20,8 @@
     --secondary: 210 40% 96.1%;
     --secondary-foreground: 222.2 47.4% 11.2%;
  
-    /* ZMIANA TUTAJ: Ciemniejszy szary dla lepszej czytelności ikon */
     --muted: 210 40% 96.1%;
-    --muted-foreground: 215 25% 40%; /* Było zbyt jasne, teraz jest stalowe */
+    --muted-foreground: 215.4 16.3% 46.9%;
  
     --accent: 210 40% 96.1%;
     --accent-foreground: 222.2 47.4% 11.2%;
@@ -30,9 +29,8 @@
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    /* ZMIANA TUTAJ: Nieco mocniejsze ramki w trybie jasnym */
-    --border: 214 32% 91%;
-    --input: 214 32% 85%; /* Ciemniejszy border inputa */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
     --ring: 221.2 83.2% 53.3%;
  
     --radius: 0.75rem;
@@ -78,52 +76,31 @@
   }
   
   body {
-    /* ZMIANA: Używamy standardowego CSS zamiast @apply, żeby uniknąć błędu */
     background-color: hsl(var(--background));
     color: hsl(var(--foreground));
-    
-    /* Subtelny gradient w tle */
-    background-image: radial-gradient(
-      circle at top center, 
-      hsl(var(--primary) / 0.05) 0%, 
-      hsl(var(--background)) 60%
-    );
-    background-attachment: fixed;
   }
 
   html {
     scroll-behavior: smooth;
   }
-  
-  /* Działające klasy utility dla typografii */
-  h1, h2, h3, h4, h5, h6 {
-    font-weight: 700;
-    letter-spacing: -0.025em;
-  }
 }
 
-@@layer utilities {
-  
-  /* === TŁO ROMBOWE (Wersja SVG "Hardcoded") === */
-  
-  /* 1. Domyślnie (TRYB JASNY): Cieniutkie SZARE linie */
+@layer utilities {
+  /* TŁO ROMBOWE */
   .bg-grid-pattern {
     background-size: 60px 60px;
-    /* SVG rysujące X (romby) w kolorze czarnym z 5% krycia */
+    /* Ciemne linie dla Light Mode */
     background-image: url("data:image/svg+xml,%3csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3e%3cg fill='none' fill-rule='evenodd'%3e%3cg stroke='rgba(0, 0, 0, 0.05)' stroke-width='1'%3e%3cpath d='M30 30L0 0'/%3e%3cpath d='M30 30L60 60'/%3e%3cpath d='M30 30L60 0'/%3e%3cpath d='M30 30L0 60'/%3e%3c/g%3e%3c/g%3e%3c/svg%3e");
     
-    /* Maska, żeby środek był wyraźny, a boki zanikały */
     mask-image: radial-gradient(circle at 50% 30%, black 40%, transparent 100%);
     -webkit-mask-image: radial-gradient(circle at 50% 30%, black 40%, transparent 100%);
   }
 
-  /* 2. W TRYBIE CIEMNYM (.dark): Cieniutkie BIAŁE linie */
+  /* Jasne linie dla Dark Mode */
   .dark .bg-grid-pattern {
-     /* SVG rysujące X (romby) w kolorze BIAŁYM z 10% krycia - to musi być widać na czarnym */
      background-image: url("data:image/svg+xml,%3csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3e%3cg fill='none' fill-rule='evenodd'%3e%3cg stroke='rgba(255, 255, 255, 0.1)' stroke-width='1'%3e%3cpath d='M30 30L0 0'/%3e%3cpath d='M30 30L60 60'/%3e%3cpath d='M30 30L60 0'/%3e%3cpath d='M30 30L0 60'/%3e%3c/g%3e%3c/g%3e%3c/svg%3e");
   }
 
-  /* Karty - efekt szkła */
   .glass-card {
     background-color: hsl(var(--card) / 0.6);
     backdrop-filter: blur(16px);
