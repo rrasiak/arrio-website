@@ -103,15 +103,18 @@
 }
 
 @layer utilities {
+  /* Nowe tło: Rombowa Siatka (Diamond Grid) */
   .bg-grid-pattern {
-    background-size: 40px 40px;
+    background-size: 40px 40px; /* Rozmiar rombów */
     background-image: 
-      linear-gradient(to right, hsl(var(--border) / 0.3) 1px, transparent 1px),
-      linear-gradient(to bottom, hsl(var(--border) / 0.3) 1px, transparent 1px);
-    mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+      linear-gradient(135deg, hsl(var(--border) / 0.15) 1px, transparent 1px),
+      linear-gradient(45deg, hsl(var(--border) / 0.15) 1px, transparent 1px);
+    /* Maska sprawia, że tło zanika na dole, nie ucinając się ostro */
+    mask-image: linear-gradient(to bottom, black 30%, transparent 90%);
+    -webkit-mask-image: linear-gradient(to bottom, black 30%, transparent 90%);
   }
   
-  /* Ponieważ @apply może robić problemy w utilities, definiujemy to klasycznie */
+  /* Reszta bez zmian */
   .glass-card {
     background-color: hsl(var(--card) / 0.4);
     backdrop-filter: blur(12px);

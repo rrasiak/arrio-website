@@ -123,12 +123,13 @@
     "q5": { "q": "Pricing model?", "a": "SaaS subscription, discounts for NGOs." },
     "cta": "Ask your own question"
   },
-  "CTA": {
+ "CTA": {
     "title": "Ready for digital transformation?",
     "subtitle": "Join organizations that switched from hundreds of Excel sheets to one system.",
     "btn_demo": "Book free demo",
     "btn_contact": "Contact us",
     "note": "No credit card required. 14 days free."
+  }
   },
   "Roadmap": {
     "label": "Logistics Modules (Q2 2026)",
