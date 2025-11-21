@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Check, Star } from "lucide-react"; // Dodajemy gwiazdkę
+import { Check, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -10,7 +10,7 @@ export function Pricing() {
   const plans = ["edu", "business", "enterprise"];
 
   return (
-    <section className="py-24 bg-background" id="pricing">
+    <section className="py-24 bg-background relative z-10" id="pricing">
       <div className="container px-4 mx-auto max-w-6xl">
         
         <div className="text-center mb-16">
@@ -27,16 +27,15 @@ export function Pricing() {
             <div 
               key={plan}
               className={cn(
-                "relative flex flex-col p-8 rounded-2xl border transition-all duration-300",
-                // Tutaj kluczowa zmiana: bg-card dla wszystkich, ale recommended ma border-primary
+                "relative flex flex-col p-8 rounded-3xl border transition-all duration-300",
+                // Sztywne kolory tła - koniec z przezroczystością, która psuje widok
                 plan === "business" 
-                  ? "bg-card border-primary shadow-2xl shadow-primary/10 scale-105 z-10" 
-                  : "bg-card/60 border-border hover:border-primary/30 hover:bg-card"
+                  ? "bg-slate-900 border-primary shadow-2xl shadow-primary/20 scale-105 z-20" 
+                  : "bg-card border-border hover:border-primary/30"
               )}
             >
-              {/* Badge "Polecane" */}
               {plan === "business" && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-primary to-purple-600 text-white text-xs font-bold px-4 py-1.5 rounded-full flex items-center gap-1 shadow-lg">
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-primary-foreground text-xs font-bold px-4 py-1.5 rounded-full flex items-center gap-1 shadow-lg">
                   <Star className="h-3 w-3 fill-current" /> RECOMMENDED
                 </div>
               )}
@@ -56,16 +55,14 @@ export function Pricing() {
                 )}
               </div>
 
-              <p className="text-sm text-muted-foreground mb-8 h-10 leading-relaxed">
+              <p className="text-sm text-muted-foreground mb-8 h-12 leading-relaxed">
                 {t(`plans.${plan}.desc`)}
               </p>
 
               <ul className="space-y-4 mb-8 flex-1">
                 {["f1", "f2", "f3"].map((feat) => (
                   <li key={feat} className="flex items-start gap-3 text-sm">
-                    <div className="mt-0.5 p-0.5 rounded-full bg-green-500/20 text-green-500">
-                        <Check className="h-3.5 w-3.5 shrink-0" />
-                    </div>
+                    <Check className="h-5 w-5 text-green-500 shrink-0" />
                     <span className="text-foreground/80">{t(`plans.${plan}.${feat}`)}</span>
                   </li>
                 ))}
@@ -73,10 +70,7 @@ export function Pricing() {
 
               <Button 
                 variant={plan === "business" ? "default" : "outline"}
-                className={cn(
-                    "w-full h-12 font-semibold",
-                    plan !== "business" && "border-border text-foreground hover:bg-secondary"
-                )}
+                className="w-full h-12 font-semibold"
               >
                 {t(`plans.${plan}.cta`)}
               </Button>
