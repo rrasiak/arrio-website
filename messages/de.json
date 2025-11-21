@@ -4,7 +4,7 @@
     "title_line1": "Arrio — modernes Notenbuch",
     "title_line2": "und interaktive Plattform",
     "title_gradient": "entwickelt für kleinere Organisationen",
-    "subtitle": "Ein Ort für Noten, Aufgaben, Dateien, Kalender, Kommunikation und Berichte — mit Unternehmensqualität und voller DSGVO-Konformität.",
+    "subtitle": "Ein zentraler Ort für Noten, Aufgaben, Dateien, Kalender, Kommunikation und Berichte — mit Unternehmensqualität und voller DSGVO-Konformität.",
     "placeholder": "Ihre E-Mail für Updates",
     "cta": "Benachrichtigen Sie mich",
     "spam_note": "Kein Spam. Abmeldung mit einem Klick."
@@ -21,42 +21,50 @@
       "rodo": "DSGVO-Konformität",
       "encryption": "AES-256 Verschlüsselung",
       "servers": "Server in der EU",
-      "uptime": "99.9% SLA Uptime",
+      "uptime": "99.9% SLA Verfügbarkeit",
       "sso": "SSO Integration",
       "audit": "Sicherheitsaudit"
     }
   },
   "TargetGroups": {
     "title": "Wer nutzt Arrio?",
-    "subtitle": "Wir richten uns an kleine und mittlere Institutionen, die Enterprise-Tools zu einem zugänglichen Preis benötigen.",
+    "subtitle": "Dedizierte Tools für vier Schlüsselsektoren. Top 5 Funktionen für Ihre Branche.",
     "groups": {
       "schools": {
-        "title": "Öffentliche Schulen",
-        "desc": "Traditionelles Notenbuch, Anwesenheit und Zeugnisse.",
-        "f1": "Konformität mit Ministerium",
-        "f2": "Stundenpläne und Vertretungen",
-        "f3": "Sichere Kommunikation"
+        "title": "Öffentliche & Private Schulen",
+        "desc": "Komplettes digitales Ökosystem. Ein Notenbuch, das Lehrern Zeit spart.",
+        "f1": "Elektronisches Notenbuch & Anwesenheit",
+        "f2": "Stundenplan & Vertretungen",
+        "f3": "Sichere Elternkommunikation",
+        "f4": "Zeugnisgenerierung",
+        "f5": "Ministerium-Schnittstellen"
       },
       "languages": {
         "title": "Sprachschulen",
-        "desc": "Spezielle Module für Lehrer, Eltern und Kinder.",
-        "f1": "Schülerportal mit Aufgaben",
-        "f2": "Kursabrechnung und Pässe",
-        "f3": "Fortschrittsberichte für Eltern"
+        "desc": "Automatisierung von Anmeldung und Zahlung. Perfekt für Tutoren.",
+        "f1": "Schülerzone (Materialien)",
+        "f2": "Abrechnung & Mahnwesen",
+        "f3": "Fortschrittsberichte",
+        "f4": "Online-Einstufungstests",
+        "f5": "Online-Unterricht (Zoom/Teams)"
       },
       "ngo": {
         "title": "Stiftungen & NGOs",
-        "desc": "Verwaltung von Freiwilligen und Projekten.",
+        "desc": "Projekt-, Personen- und Finanzmanagement an einem sicheren Ort.",
         "f1": "Freiwilligendatenbank",
         "f2": "Grant-Berichterstattung",
-        "f3": "Einwilligungen & DSGVO"
+        "f3": "DSGVO & Einwilligungen",
+        "f4": "Spendenverwaltung",
+        "f5": "Event-Registrierung"
       },
       "companies": {
         "title": "Firmen & L&D",
-        "desc": "Mitarbeiter-Onboarding und internes Training.",
-        "f1": "Schulungspfade",
-        "f2": "Zertifikate und Tests",
-        "f3": "HRIS-Integrationen"
+        "desc": "Mitarbeiterentwicklung und B2B-Training. Professionelle Karrierepfade.",
+        "f1": "Mitarbeiter-Onboarding",
+        "f2": "Zertifikate mit QR-Code",
+        "f3": "HRIS-Integrationen (SAP)",
+        "f4": "Kompetenzmatrix",
+        "f5": "Schulungsbudgetierung"
       }
     }
   },
@@ -76,7 +84,7 @@
   "MobileApp": {
     "badge": "Für Eltern & Schüler",
     "title": "Schule in Ihrer Tasche",
-    "subtitle": "Volle Kontrolle über die Bildung vom Telefon aus. Notenbenachrichtigungen, Entschuldigungen mit einem Klick und Lehrer-Chat. (Logistik-App folgt separat).",
+    "subtitle": "Volle Kontrolle über die Bildung vom Telefon aus. Notenbenachrichtigungen, Entschuldigungen mit einem Klick und Lehrer-Chat. (Hinweis: Die Logistik-App wird separat entwickelt).",
     "feature1": "Push-Benachrichtigungen (Noten, Hinweise)",
     "feature2": "Hausaufgaben einreichen (Foto/PDF)",
     "feature3": "Sicherer Chat mit Lehrern",
@@ -88,7 +96,7 @@
         "notif_title": "Neue Note",
         "notif_desc": "Mathe: 1 (Test)",
         "tasks_title": "Anstehende Aufgaben",
-        "task1_title": "Geschichte: Präsentation",
+        "task1_title": "Geschichte: Referat",
         "task1_time": "Morgen, 8:00",
         "task2_title": "Englisch: Vokabeln",
         "task2_time": "Mittwoch, 10:30"
@@ -97,7 +105,7 @@
   "Pricing": {
     "title": "Transparente Preise",
     "subtitle": "Wählen Sie einen Plan, der zur Größe Ihrer Organisation passt. Keine versteckten Kosten.",
-    "monthly": "/ monat",
+    "monthly": "/ Monat",
     "plans": {
       "edu": { "name": "Bildung & NGO", "price": "Individuell", "desc": "Für öffentliche Schulen, Stiftungen und Vereine.", "f1": "Unbegrenzte Schüler/Begünstigte", "f2": "Notenbuch & Kommunikation", "f3": "Priorisierter Support", "cta": "Angebot anfordern" },
       "business": { "name": "Business", "price": "190 EUR", "desc": "Für Sprachschulen und Schulungsunternehmen.", "f1": "Bis zu 500 aktive Schüler", "f2": "Module: CRM, Pässe, Kalender", "f3": "Standard SLA 99.5%", "cta": "Test starten" },
@@ -142,41 +150,71 @@
     "c6": { "title": "Lager (WMS)", "desc": "Einfache Bestands- und Palettenverfolgung." }
   },
   "Contact": {
-    "title": "Kontakt",
-    "subtitle": "Wir sind für Sie da.",
-    "status_title": "Strukturen im Aufbau",
-    "status_desc": "Wir bauen derzeit vollständige Organisationsstrukturen und Support-Teams auf.",
-    "soon": "Telefonischer und geschäftlicher Kontakt bald verfügbar.",
-    "email_label": "Vorläufiger E-Mail-Kontakt:",
+    "hero_title": "Lassen Sie uns sprechen",
+    "hero_subtitle": "Unser Team ist bereit, alle Fragen zu Plattform, Sicherheit und Zusammenarbeit zu beantworten.",
+    "sales_title": "Vertriebsabteilung",
+    "sales_desc": "Möchten Sie Arrio einführen? Buchen Sie eine Demo und erhalten Sie ein Angebot.",
+    "support_title": "Technischer Support",
+    "support_desc": "Bereits Kunde? Schreiben Sie uns bezüglich Konfiguration oder Fehlern.",
+    "partners_title": "Büro & Partner",
+    "partners_desc": "Wir laden Systemintegratoren und lokale Regierungen zur Zusammenarbeit ein.",
+    "hours_title": "Bürozeiten",
+    "hours_desc": "Werktags verfügbar.",
+    "phone_title": "Hotline",
+    "phone_desc": "Der vollständige Telefonsupport wird derzeit implementiert und ab Q2 2026 verfügbar sein.",
+    "title": "Kontaktzentrum",
+    "subtitle": "Ihre Anfrage geht direkt an die zuständige Abteilung. Wir wachsen schnell.",
+    "status_title": "Strukturerweiterung",
+    "status_desc": "Wir bauen derzeit dedizierte Support-Teams für Bildung und Logistik auf. Bitte erlauben Sie bis zu 24 Stunden für eine Antwort.",
+    "soon": "Telefon-Hotline bald verfügbar.",
+    "email_label": "Schreiben Sie uns:",
     "btn_back": "Zurück zur Startseite"
   },
   "Legal": {
-    "privacy_title": "Datenschutzerklärung",
-    "terms_title": "Nutzungsbedingungen",
-    "updated": "Letzte Aktualisierung: November 2025",
-    "sections": {
-      "general": "Allgemeine Bestimmungen",
-      "data": "Personenbezogene Daten & DSGVO",
-      "cookies": "Cookies",
-      "contact": "Kontakt",
-      "admin_title": "Datenverantwortlicher",
-      "admin_content": "Arrio Systems ist der Verantwortliche.",
-      "data_title": "Verarbeitungszweck",
-      "data_content": "Bereitstellung von SaaS-Diensten.",
-      "security_title": "Sicherheit",
-      "security_content": "SSL- und AES-256-Verschlüsselung.",
-      "rights_title": "Rechte",
-      "rights_content": "Zugriff, Bearbeitung, Löschung.",
-      "cookies_title": "Cookies",
-      "cookies_content": "Wir verwenden Cookies für den Betrieb."
+    "Privacy": {
+      "title": "Datenschutzerklärung",
+      "updated": "Letzte Aktualisierung: 20.11.2025",
+      "version": "Version 2.1",
+      "footer_note": "Ihre Daten sind sicher. Wir verwenden End-to-End-Verschlüsselung.",
+      "s1_title": "Datenverantwortlicher",
+      "s1_content": "Verantwortlich für personenbezogene Daten ist Arrio Systems mit Sitz in der EU. Wir verarbeiten Daten gemäß der Verordnung (EU) 2016/679 (DSGVO).",
+      "s2_title": "Umfang der Datenerhebung",
+      "s2_content": "Das System verarbeitet Daten, die für Bildungs- und Logistikdienste erforderlich sind: Identifikationsdaten (Name, ID), Kontaktdaten (E-Mail, Telefon) und operative Daten.",
+      "s3_title": "Zweck der Verarbeitung",
+      "s3_content": "Daten werden verarbeitet für: \n1. Ausführung des SaaS-Vertrags. \n2. Gewährleistung der Kontosicherheit. \n3. Erfüllung gesetzlicher Pflichten.",
+      "s4_title": "Auftragsverarbeiter",
+      "s4_content": "Wir nutzen vertrauenswürdige Infrastrukturanbieter: Amazon Web Services (Hosting), Stripe (Zahlungen), Vercel (Web-Infrastruktur). Alle Server befinden sich im Europäischen Wirtschaftsraum (Frankfurt/Warschau).",
+      "s5_title": "Benutzerrechte",
+      "s5_content": "Sie haben das Recht auf: Zugang zu Ihren Daten, Berichtigung, Löschung ('Recht auf Vergessenwerden'), Einschränkung der Verarbeitung und Datenübertragbarkeit.",
+      "s6_title": "Cookies & Analytik",
+      "s6_content": "Wir verwenden essentielle Sitzungscookies und analytische Cookies (Google Analytics 4 mit IP-Anonymisierung). Sie können Cookies im Browser deaktivieren.",
+      "s7_title": "Speicherdauer",
+      "s7_content": "Daten werden für die Dauer des Vertrags und nach dessen Beendigung für den gesetzlich vorgeschriebenen Zeitraum gespeichert.",
+      "s8_title": "Kontakt zum DSB",
+      "s8_content": "Für Fragen zum Datenschutz kontaktieren Sie bitte unseren Datenschutzbeauftragten unter: privacy@arrio.app."
     },
-    "terms": {
-      "intro_title": "Einführung",
-      "intro_content": "Nutzungsbedingungen.",
-      "service_title": "Dienste",
-      "service_content": "Bereitstellung von SaaS-Software.",
-      "resp_title": "Haftung",
-      "resp_content": "99.5% SLA Garantie."
-    }
+    "Terms": {
+      "title": "Nutzungsbedingungen",
+      "effective_date": "Gültig ab: 01.01.2025",
+      "disclaimer": "Dieses Dokument stellt eine rechtsverbindliche Vereinbarung zwischen dem Nutzer und Arrio Systems dar.",
+      "s1_title": "Allgemeine Bestimmungen",
+      "s1_content": "Diese Bedingungen regeln die Nutzung des Arrio-Dienstes (nachfolgend: System), der im SaaS-Modell verfügbar ist. Die Registrierung eines Kontos bedeutet die Akzeptanz dieser Bedingungen.",
+      "s2_title": "Technische Anforderungen",
+      "s2_content": "Zur Nutzung des Systems benötigen Sie: \n1. Ein Gerät mit Internetzugang. \n2. Einen HTML5-fähigen Browser (Chrome, Firefox, Safari, Edge). \n3. Eine aktive E-Mail-Adresse.",
+      "s3_title": "Lizenz und Urheberrecht",
+      "s3_content": "Der Anbieter gewährt dem Nutzer eine kostenpflichtige, nicht-exklusive, nicht übertragbare Lizenz zur Nutzung des Systems für die Dauer des Abonnements. Alle Urheberrechte verbleiben bei Arrio Systems.",
+      "s4_title": "Zahlungen & Abonnements",
+      "s4_content": "Der Zugang zu vollen Funktionen ist kostenpflichtig gemäß der Preisliste. Gebühren werden im Voraus für den Abrechnungszeitraum erhoben. Nichtzahlung führt zur Kontosperrung nach 14 Tagen.",
+      "s5_title": "Dienstverfügbarkeit (SLA)",
+      "s5_content": "Wir garantieren eine Systemverfügbarkeit von 99.5% pro Monat. Technische Wartungsarbeiten werden nachts durchgeführt und zählen nicht zur Ausfallzeit.",
+      "s6_title": "Haftung",
+      "s6_content": "Der Betreiber haftet nicht für Schäden, die durch die Weitergabe von Passwörtern an Dritte durch den Nutzer oder durch Unterbrechungen des Internetzugangs auf Seiten des Nutzers entstehen.",
+      "s7_title": "Vertragsbeendigung",
+      "s7_content": "Der Nutzer kann die Dienste jederzeit mit Wirkung zum Ende des bezahlten Abrechnungszeitraums kündigen. Das Konto kann über die Einstellungen gelöscht werden.",
+      "s8_title": "Schlussbestimmungen",
+      "s8_content": "In nicht geregelten Angelegenheiten gilt das Recht der Europäischen Union. Gerichtsstand ist der Sitz des Diensteanbieters."
+    },
+    "privacy_title": "Datenschutzerklärung",
+    "terms_title": "Nutzungsbedingungen"
   }
 }

@@ -26,37 +26,45 @@
       "audit": "Audit de securitate"
     }
   },
-  "TargetGroups": {
+ "TargetGroups": {
     "title": "Cine folosește Arrio?",
-    "subtitle": "Țintim instituțiile mici și mijlocii care au nevoie de instrumente nivel 'enterprise' dar la un preț accesibil.",
+    "subtitle": "Instrumente dedicate pentru patru sectoare cheie. Top 5 funcții pentru industria ta.",
     "groups": {
       "schools": {
-        "title": "Școli Publice",
-        "desc": "Catalog tradițional, prezență și certificate.",
-        "f1": "Conformitate ministerială",
-        "f2": "Orar și înlocuiri",
-        "f3": "Comunicare sigură"
+        "title": "Școli Publice și Private",
+        "desc": "Ecosistem digital complet. Un catalog care economisește timpul profesorilor.",
+        "f1": "Catalog Electronic & Prezență",
+        "f2": "Orar & Înlocuiri",
+        "f3": "Comunicare Sigură Părinți",
+        "f4": "Generare Rapoarte Școlare",
+        "f5": "Integrări Ministeriale"
       },
       "languages": {
         "title": "Școli de Limbi Străine",
-        "desc": "Module dedicate pentru tutori, părinți și copii.",
-        "f1": "Portal student cu teme",
-        "f2": "Facturare cursuri și abonamente",
-        "f3": "Rapoarte progres părinți"
+        "desc": "Automatizarea înscrierilor și plăților. Perfect pentru tutori.",
+        "f1": "Zona Student (Materiale)",
+        "f2": "Facturare & Colectare",
+        "f3": "Rapoarte de Progres",
+        "f4": "Teste de Plasament Online",
+        "f5": "Lecții Online (Zoom/Teams)"
       },
       "ngo": {
         "title": "Fundații și ONG-uri",
-        "desc": "Management voluntari și proiecte.",
-        "f1": "Bază de date voluntari",
-        "f2": "Raportare granturi",
-        "f3": "Acorduri și GDPR beneficiari"
+        "desc": "Management proiecte, oameni și fonduri într-un singur loc sigur.",
+        "f1": "Bază de Date Voluntari",
+        "f2": "Raportare Granturi",
+        "f3": "GDPR & Acorduri",
+        "f4": "Management Donații",
+        "f5": "Înregistrare Evenimente"
       },
       "companies": {
-        "title": "Companii și L&D",
-        "desc": "Onboarding angajați și training intern.",
-        "f1": "Parcursuri de formare",
-        "f2": "Certificate și teste",
-        "f3": "Integrări HRIS"
+        "title": "Companii și Training",
+        "desc": "Dezvoltare angajați și training B2B. Parcursuri profesionale.",
+        "f1": "Onboarding Angajați",
+        "f2": "Certificate cu Cod QR",
+        "f3": "Integrări HRIS (SAP)",
+        "f4": "Matrice Competențe",
+        "f5": "Bugetare Training"
       }
     }
   },
@@ -142,41 +150,72 @@
     "c6": { "title": "Depozit (WMS)", "desc": "Urmărire simplă stocuri și paleți." }
   },
   "Contact": {
-    "title": "Contact",
-    "subtitle": "Suntem aici pentru tine.",
-    "status_title": "Creăm structuri",
-    "status_desc": "În prezent creăm structuri organizaționale complete și echipe de suport.",
-    "soon": "Contactul telefonic și de birou va fi disponibil în curând.",
-    "email_label": "Contact e-mail temporar:",
-    "btn_back": "Înapoi"
+    "hero_title": "Să discutăm",
+    "hero_subtitle": "Echipa noastră este gata să răspundă la orice întrebare.",
+    "sales_title": "Vânzări",
+    "sales_desc": "Vrei să implementezi Arrio? Rezervă un demo.",
+    "support_title": "Suport Tehnic",
+    "support_desc": "Ești deja client? Scrie-ne despre configurație sau bug-uri.",
+    "partners_title": "Birou & Parteneri",
+    "partners_desc": "Invităm integratori și guverne locale să colaboreze.",
+    "hours_title": "Program",
+    "hours_desc": "Suntem disponibili în zilele lucrătoare.",
+    "phone_title": "Hotline",
+    "phone_desc": "Suportul telefonic va fi disponibil în Q2 2026.",
+    "title": "Centru de Contact",
+    "subtitle": "Solicitarea ta ajunge direct la echipa relevantă.",
+    "status_title": "Extindere Structuri",
+    "status_desc": "Implementăm echipe de suport dedicate.",
+    "soon": "Hotline în curând.",
+    "email_label": "Scrie-ne:",
+    "btn_back": "Înapoi acasă"
   },
   "Legal": {
     "privacy_title": "Politica de Confidențialitate",
     "terms_title": "Termeni și Condiții",
-    "updated": "Ultima actualizare: Noiembrie 2025",
-    "sections": {
-      "general": "Dispoziții generale",
-      "data": "Date personale & GDPR",
-      "cookies": "Cookie-uri",
-      "contact": "Contact",
-      "admin_title": "Controlor",
-      "admin_content": "Arrio Systems.",
-      "data_title": "Scop",
-      "data_content": "SaaS.",
-      "security_title": "Securitate",
-      "security_content": "SSL, AES.",
-      "rights_title": "Drepturi",
-      "rights_content": "Acces, ștergere.",
-      "cookies_title": "Cookies",
-      "cookies_content": "Utilizare cookie-uri."
+    "updated": "Actualizat: 21 Noiembrie 2025",
+    "Privacy": {
+      "title": "Politica de Confidențialitate",
+      "updated": "Versiune: 2.0",
+      "version": "Valabil de la: 21.11.2025",
+      "footer_note": "Date securizate prin criptare TLS.",
+      "s1_title": "Operatorul de Date",
+      "s1_content": "Operatorul este Arrio Systems (UE). Prelucrăm datele conform Regulamentului (UE) 2016/679 (GDPR).",
+      "s2_title": "Scopul Prelucrării",
+      "s2_content": "Prelucrăm date necesare serviciului SaaS: \n1. Date înregistrare. \n2. Date operaționale. \n3. Date plată.",
+      "s3_title": "Temei Legal",
+      "s3_content": "Baza legală: \n- Art. 6.1.b GDPR (contract). \n- Art. 6.1.c GDPR (obligație legală).",
+      "s4_title": "Împuterniciți",
+      "s4_content": "Folosim: AWS (Frankfurt), Stripe, Vercel. Serverele sunt în SEE.",
+      "s5_title": "Drepturile Tale",
+      "s5_content": "Ai dreptul la: acces, rectificare, ștergere, restricționare și portabilitate.",
+      "s6_title": "Cookie-uri",
+      "s6_content": "Folosim cookie-uri esențiale și analitice (GA4).",
+      "s7_title": "Păstrarea Datelor",
+      "s7_content": "Pe durata contractului și conform legilor fiscale.",
+      "s8_title": "Contact DPO",
+      "s8_content": "Contactează DPO la: privacy@arrio.app."
     },
-    "terms": {
-      "intro_title": "Intro",
-      "intro_content": "Reguli.",
-      "service_title": "Servicii",
-      "service_content": "Software SaaS.",
-      "resp_title": "Răspundere",
-      "resp_content": "SLA 99.5%."
+    "Terms": {
+      "title": "Termeni și Condiții de Utilizare",
+      "effective_date": "Din: 01.01.2025",
+      "disclaimer": "Acord juridic obligatoriu.",
+      "s1_title": "Dispoziții Generale",
+      "s1_content": "Reguli de utilizare Arrio SaaS. Înregistrarea implică acceptarea.",
+      "s2_title": "Cerințe Tehnice",
+      "s2_content": "Necesare: Internet, Browser modern, Email.",
+      "s3_title": "Licență",
+      "s3_content": "Licență neexclusivă pe durata abonamentului.",
+      "s4_title": "Plăți",
+      "s4_content": "Plata în avans conform Listei de Prețuri. Suspendare după 14 zile de neplată.",
+      "s5_title": "Disponibilitate (SLA)",
+      "s5_content": "Garantăm 99.5% uptime lunar.",
+      "s6_title": "Răspundere",
+      "s6_content": "Nu răspundem pentru utilizare incorectă sau pierderea parolei.",
+      "s7_title": "Reziliere",
+      "s7_content": "Oricând, cu efect la finalul perioadei plătite.",
+      "s8_title": "Lege Aplicabilă",
+      "s8_content": "Legislația UE."
     }
   }
 }

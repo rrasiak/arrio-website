@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { ModeToggle } from "@/components/common/ModeToggle";
 import { LangSwitcher } from "@/components/common/LangSwitcher";
@@ -11,11 +11,14 @@ import { motion, AnimatePresence } from "framer-motion";
 
 export function Header() {
   const t = useTranslations("Navigation");
+  const locale = useLocale();
   const [isOpen, setIsOpen] = useState(false);
 
   const closeMenu = () => setIsOpen(false);
 
-  // Linki z hashami do sekcji
+  // Funkcja budująca linki. Jeśli jesteśmy na podstronie, dodaje '/' na początek.
+  const getNavLink = (hash: string) => `/${locale}${hash}`;
+
   const navLinks = [
     { href: "#features", label: t("features") },
     { href: "#roadmap", label: t("roadmap") },
@@ -37,9 +40,11 @@ export function Header() {
         {/* NAWIGACJA DESKTOP */}
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-muted-foreground">
           {navLinks.map((link) => (
-            <a // Używamy <a> dla kotwic na tej samej stronie dla płynnego scrolla
+            <a 
               key={link.href}
-              href={link.href} 
+              // Używamy zwykłego href z pełną ścieżką (np. /pl#features)
+              // To gwarantuje powrót na główną z podstron
+              href={getNavLink(link.href)} 
               className="hover:text-primary transition-colors hover:bg-secondary/50 px-3 py-1.5 rounded-md"
             >
               {link.label}
@@ -47,23 +52,21 @@ export function Header() {
           ))}
         </nav>
 
-        {/* PRAWA STRONA (Desktop) */}
-        <div className="hidden md:flex items-center gap-3">
-          {/* Flagi Desktop */}
-          <LangSwitcher />
+        {/* PRAWA STRONA */}
+        <div className="flex items-center gap-2 sm:gap-3">
+          <div className="scale-90 sm:scale-100 flex items-center gap-2">
+            <LangSwitcher />
+            <ModeToggle />
+          </div>
           
-          <div className="w-[1px] h-6 bg-border mx-1" />
-          <ModeToggle />
-          <Button className="font-semibold shadow-md ml-2">
+          <div className="hidden md:block h-6 w-[1px] bg-border/60 mx-1" />
+
+          <Button className="hidden md:inline-flex font-semibold shadow-md">
             {t("login")}
           </Button>
-        </div>
 
-        {/* MOBILE TOGGLES (Widoczne zawsze na mobile obok burgera) */}
-        <div className="flex items-center gap-2 md:hidden">
-           <ModeToggle />
-           <button 
-            className="p-2 text-foreground hover:bg-secondary/50 rounded-md transition-colors" 
+          <button 
+            className="md:hidden p-2 ml-1 text-foreground hover:bg-secondary/50 rounded-md transition-colors" 
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Menu"
           >
@@ -72,7 +75,7 @@ export function Header() {
         </div>
       </div>
 
-      {/* === MOBILE MENU === */}
+      {/* MOBILE MENU */}
       <AnimatePresence>
         {isOpen && (
           <motion.div
@@ -80,34 +83,24 @@ export function Header() {
             animate={{ opacity: 1, height: "100vh" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: "easeInOut" }}
-            className="absolute top-16 left-0 right-0 bg-background border-b border-border overflow-hidden md:hidden flex flex-col z-40"
+            className="absolute top-16 left-0 right-0 bg-background border-b border-border overflow-hidden md:hidden flex flex-col"
           >
-            <div className="p-6 flex flex-col gap-8">
-              
-              {/* Flagi Mobile (Duże) */}
-              <div>
-                <p className="text-xs text-muted-foreground uppercase tracking-widest mb-3 text-center">Język / Language</p>
-                <LangSwitcher mobile />
-              </div>
-
-              <hr className="border-border/50" />
-
-              {/* Linki Mobile */}
-              <nav className="flex flex-col space-y-2">
+            <div className="p-4 flex flex-col gap-6">
+              <nav className="flex flex-col space-y-1">
                 {navLinks.map((link) => (
                   <a
                     key={link.href}
-                    href={link.href}
+                    href={getNavLink(link.href)}
                     onClick={closeMenu}
-                    className="text-lg font-medium px-4 py-3 rounded-xl hover:bg-secondary/50 border border-transparent hover:border-border/50 transition-all flex items-center justify-between"
+                    className="text-lg font-medium px-4 py-4 rounded-xl hover:bg-secondary/50 border border-transparent hover:border-border/50 transition-all flex items-center justify-between group"
                   >
                     {link.label}
-                    <span className="text-muted-foreground text-sm">→</span>
+                    <span className="text-muted-foreground group-hover:text-primary text-sm">→</span>
                   </a>
                 ))}
               </nav>
 
-              <div className="mt-auto">
+              <div className="mt-auto pt-4 border-t border-border/40">
                 <Button className="w-full font-bold text-lg h-14 shadow-lg" onClick={closeMenu}>
                   {t("login")}
                 </Button>

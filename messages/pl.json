@@ -27,36 +27,44 @@
     }
   },
   "TargetGroups": {
-    "title": "Jak organizacje korzystają z Arrio?",
-    "subtitle": "Celujemy w mniejsze i średnie instytucje, które potrzebują narzędzia z poziomu „enterprise”, ale w przystępnym wydaniu i cenie.",
+    "title": "Kto korzysta z Arrio?",
+    "subtitle": "Dostarczamy dedykowane narzędzia dla czterech kluczowych sektorów. Wybraliśmy 5 najważniejszych funkcji dla każdej branży.",
     "groups": {
       "schools": {
-        "title": "Szkoły publiczne",
-        "desc": "Tradycyjny dziennik, frekwencja i świadectwa.",
-        "f1": "Zgodność z wymogami MEN",
-        "f2": "Plan lekcji i zastępstwa",
-        "f3": "Bezpieczna komunikacja"
+        "title": "Szkoły Publiczne i Prywatne",
+        "desc": "Kompletny ekosystem cyfrowy zgodny z wymogami MEiN. Dziennik, który oszczędza czas nauczycieli.",
+        "f1": "Elektroniczny Dziennik i Frekwencja",
+        "f2": "Plan lekcji i automatyczne zastępstwa",
+        "f3": "Bezpieczna komunikacja z rodzicami",
+        "f4": "Generowanie świadectw i arkuszy",
+        "f5": "Integracja z mLegitymacją i SIO"
       },
       "languages": {
         "title": "Szkoły Językowe",
-        "desc": "Specjalne moduły dla lektorów, rodziców i dzieci.",
-        "f1": "Portal ucznia z zadaniami",
-        "f2": "Rozliczenia kursów i karnety",
-        "f3": "Raporty postępów dla rodziców"
+        "desc": "Automatyzacja zapisów, płatności i nauki hybrydowej. Idealne dla lektorów i właścicieli.",
+        "f1": "Strefa Studenta (Materiały, Zadania)",
+        "f2": "Rozliczenia kursów i windykacja",
+        "f3": "Raporty postępów (Descriptive Feedback)",
+        "f4": "Testy poziomujące online",
+        "f5": "Lekcje online (Zoom/Teams)"
       },
       "ngo": {
         "title": "Fundacje i NGO",
-        "desc": "Zarządzanie wolontariatem i projektami.",
-        "f1": "Baza wolontariuszy",
-        "f2": "Raportowanie grantów",
-        "f3": "Zgody i RODO beneficjentów"
+        "desc": "Zarządzanie projektami, ludźmi i finansowaniem w jednym, bezpiecznym miejscu.",
+        "f1": "Baza wolontariuszy i ewidencja godzin",
+        "f2": "Raportowanie wskaźników do grantów",
+        "f3": "Zgody RODO i wizerunkowe (CMS)",
+        "f4": "Obsługa darowizn i zbiórek",
+        "f5": "Rejestracja na wydarzenia"
       },
       "companies": {
-        "title": "Firmy i L&D",
-        "desc": "Onboarding pracowników i szkolenia wewnętrzne.",
-        "f1": "Ścieżki szkoleniowe",
-        "f2": "Certyfikaty i testy",
-        "f3": "Integracje HRIS"
+        "title": "Firmy Szkoleniowe i L&D",
+        "desc": "Rozwój pracowników i sprzedaż szkoleń B2B. Profesjonalne ścieżki kariery.",
+        "f1": "Onboarding pracowników (Ścieżki)",
+        "f2": "Certyfikaty z kodami QR",
+        "f3": "Integracje z HRIS (SAP/Workday)",
+        "f4": "Matryce kompetencji (Skill Matrix)",
+        "f5": "Budżetowanie szkoleń"
       }
     }
   },
@@ -66,7 +74,7 @@
     "list": {
       "gradebook": { "label": "Dziennik elektroniczny", "desc": "Automatyczne średnie ważone, kategorie ocen, wagi i pełna historia zmian." },
       "attendance": { "label": "Frekwencja i plan", "desc": "Szybkie sprawdzanie obecności, usprawiedliwienia online i zastępstwa." },
-      "messages": { "label": "Komunikacja", "desc": "Czat z rodzicami i grupami bez konieczności używania prywatnych komunikatorów." },
+      "messages": { "label": "Komunikacja (Czat)", "desc": "Szybki czat z rodzicami i grupami bez konieczności używania prywatnych komunikatorów." },
       "homework": { "label": "Zadania i Prace", "desc": "Wysyłanie zadań, przesyłanie plików zwrotnych i ocenianie w jednym widoku." },
       "resources": { "label": "Biblioteka plików", "desc": "Współdzielone materiały dydaktyczne, skrypty i dokumenty szkolne." },
       "mail": { "label": "Poczta Wewnętrzna", "desc": "Oficjalna skrzynka odbiorcza do formalnej korespondencji i pism urzędowych." },
@@ -82,16 +90,16 @@
     "feature3": "Szybki kontakt z kadrą / lektorem",
     "btn_ios": "Pobierz na iOS",
     "btn_android": "Pobierz na Android",
-   "Mockup": {
-        "header_hi": "Dzień Dobry",
-        "header_title": "Twoje Postępy",
-        "notif_title": "Nowa ocena",
-        "notif_desc": "Matematyka: 5 (Sprawdzian)",
-        "tasks_title": "Nadchodzące zadania",
-        "task1_title": "Historia: Prezentacja",
-        "task1_time": "Jutro, 8:00",
-        "task2_title": "Angielski: Słówka",
-        "task2_time": "Środa, 10:30"
+    "Mockup": {
+        "header_hi": "Dzień dobry",
+        "header_title": "Twój Panel",
+        "notif_title": "Nowa wiadomość",
+        "notif_desc": "Zmiana statusu zlecenia",
+        "tasks_title": "Dzisiejsze zadania",
+        "task1_title": "Raport miesięczny",
+        "task1_time": "Termin: 14:00",
+        "task2_title": "Spotkanie zespołu",
+        "task2_time": "Online • 15:30"
     }
   },
   "Pricing": {
@@ -106,7 +114,7 @@
   },
   "Onboarding": {
     "title": "Jak wygląda wdrożenie?",
-    "subtitle": "Chcemy, aby przejście na Arrio było płynne i bezpieczne.",
+    "subtitle": "Chceme, aby przejście na Arrio było płynne i bezpieczne.",
     "steps": {
       "s1": { "period": "DZIEŃ 0", "title": "Poznajemy potrzeby", "i1": "Analiza wymagań", "i2": "Mapowanie ról", "i3": "Plan migracji" },
       "s2": { "period": "DO 2 TYGODNI", "title": "Konfiguracja", "i1": "Przygotowanie instancji", "i2": "Import danych", "i3": "Start pilotażu" },
@@ -142,41 +150,72 @@
     "c6": { "title": "Magazyn (WMS)", "desc": "Prosta ewidencja stanów i palet." }
   },
   "Contact": {
-    "title": "Skontaktuj się z nami",
+    "hero_title": "Porozmawiajmy o wdrożeniu",
+    "hero_subtitle": "Nasz zespół jest gotowy odpowiedzieć na każde pytanie dotyczące platformy, bezpieczeństwa i modelu współpracy.",
+    "sales_title": "Dział Sprzedaży",
+    "sales_desc": "Chcesz wdrożyć Arrio w swojej szkole lub firmie? Umów demo i poznaj ofertę dla instytucji.",
+    "support_title": "Wsparcie Techniczne",
+    "support_desc": "Jesteś już klientem? Pisz do nas w sprawie konfiguracji, błędów lub propozycji nowych funkcji.",
+    "partners_title": "Biuro i Partnerzy",
+    "partners_desc": "Zapraszamy do współpracy integratorów systemów, wydawnictwa oraz samorządy.",
+    "hours_title": "Godziny Pracy",
+    "hours_desc": "Jesteśmy dostępni w dni robocze.",
+    "phone_title": "Infolinia",
+    "phone_desc": "Pełne wsparcie telefoniczne jest obecnie wdrażane i będzie dostępne w Q2 2026.",
+    "title": "Kontakt",
     "subtitle": "Jesteśmy tu dla Ciebie.",
-    "status_title": "Budowa Struktur Operacyjnych",
-    "status_desc": "Aktualnie wdrażamy struktury obsługi klienta i wsparcia technicznego (BOK).",
-    "soon": "Pełny kontakt telefoniczny i biurowy będzie dostępny wkrótce.",
-    "email_label": "Tymczasowy kontakt mailowy:",
-    "btn_back": "Wróć na stronę główną"
+    "status_title": "Rozbudowa Struktur",
+    "status_desc": "Aktualnie wdrażamy dedykowane zespoły wsparcia dla edukacji i logistyki.",
+    "soon": "Pełny kontakt telefoniczny wkrótce.",
+    "email_label": "Napisz do nas:",
+    "btn_back": "Powrót na stronę główną"
   },
-  "Legal": {
+ "Legal": {
     "privacy_title": "Polityka Prywatności",
-    "terms_title": "Regulamin",
-    "updated": "Ostatnia aktualizacja: Listopad 2025",
-    "sections": {
-      "general": "Postanowienia ogólne",
-      "data": "Dane osobowe i RODO",
-      "cookies": "Pliki Cookies",
-      "contact": "Kontakt",
-      "admin_title": "Administrator Danych",
-      "admin_content": "Administratorem jest Arrio Systems. Dane są bezpieczne w UE.",
-      "data_title": "Cel przetwarzania",
-      "data_content": "Realizacja usług SaaS, dziennik, logistyka.",
-      "security_title": "Bezpieczeństwo",
-      "security_content": "Szyfrowanie SSL i AES-256.",
-      "rights_title": "Prawa",
-      "rights_content": "Wgląd, edycja, usunięcie danych.",
-      "cookies_title": "Cookies",
-      "cookies_content": "Używamy cookies do działania serwisu."
+    "terms_title": "Regulamin Serwisu",
+    "updated": "Ostatnia aktualizacja: 21 Listopada 2025",
+    "Privacy": {
+      "title": "Polityka Prywatności",
+      "updated": "Wersja dokumentu: 2.0",
+      "version": "Obowiązuje od: 21.11.2025",
+      "footer_note": "Twoje dane są chronione szyfrowaniem TLS 1.3 oraz przechowywane w strefie EOG.",
+      "s1_title": "Administrator Danych Osobowych",
+      "s1_content": "Administratorem Twoich danych osobowych jest Arrio Systems Sp. z o.o. (w organizacji) z siedzibą w Warszawie, Polska. Przetwarzamy Twoje dane zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO) oraz krajowymi przepisami o ochronie danych.",
+      "s2_title": "Zakres i Cel Przetwarzania",
+      "s2_content": "Przetwarzamy dane niezbędne do świadczenia usługi SaaS: \n1. Dane Rejestrowe (Imię, Nazwisko, Email, Nazwa Instytucji) – w celu założenia konta i realizacji umowy. \n2. Dane Operacyjne (Dzienniki, Trasy, Zlecenia) – w celu zapewnienia funkcjonalności systemu. \n3. Dane Płatnicze – w celu realizacji rozliczeń (procesowane przez zewnętrznych operatorów).",
+      "s3_title": "Podstawy Prawne",
+      "s3_content": "Twoje dane przetwarzamy na podstawie: \n- Art. 6 ust. 1 lit. b RODO (wykonanie umowy). \n- Art. 6 ust. 1 lit. c RODO (obowiązek prawny, np. księgowość). \n- Art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes, np. bezpieczeństwo).",
+      "s4_title": "Odbiorcy Danych (Procesorzy)",
+      "s4_content": "Powierzamy przetwarzanie danych zaufanym partnerom technologicznym, którzy gwarantują zgodność z RODO: \n- Amazon Web Services (infrastruktura serwerowa, Frankfurt). \n- Stripe / PayPal (bramki płatnicze). \n- Vercel Inc. (hosting aplikacji). \nNie sprzedajemy Twoich danych podmiotom trzecim.",
+      "s5_title": "Prawa Użytkownika",
+      "s5_content": "Przysługuje Ci prawo do: \n- Dostępu do treści swoich danych. \n- Ich sprostowania, usunięcia (prawo do bycia zapomnianym). \n- Ograniczenia przetwarzania. \n- Przenoszenia danych (eksport do formatu CSV/XML). \n- Wniesienia skargi do Prezesa UODO.",
+      "s6_title": "Polityka Plików Cookies",
+      "s6_content": "Serwis wykorzystuje pliki Cookies w celach: \n1. Niezbędnych (utrzymanie sesji logowania, CSRF token). \n2. Analitycznych (anonimowe statystyki ruchu Google Analytics 4 z maskowaniem IP). \nMożesz zarządzać zgodami w ustawieniach przeglądarki.",
+      "s7_title": "Okres Przechowywania Danych",
+      "s7_content": "Dane osobowe przechowujemy przez okres trwania umowy o świadczenie usług. Po jej zakończeniu dane są archiwizowane przez okres wymagany przepisami prawa podatkowego (5 lat) lub do czasu przedawnienia roszczeń.",
+      "s8_title": "Kontakt z Inspektorem Danych",
+      "s8_content": "Wyznaczyliśmy Inspektora Ochrony Danych (IOD), z którym możesz skontaktować się w każdej sprawie dotyczącej prywatności pod adresem: privacy@arrio.app lub listownie na adres siedziby firmy."
     },
-    "terms": {
-      "intro_title": "Wstęp",
-      "intro_content": "Zasady korzystania z serwisu Arrio.",
-      "service_title": "Usługi",
-      "service_content": "Dostarczamy oprogramowanie SaaS.",
-      "resp_title": "Odpowiedzialność",
-      "resp_content": "Gwarantujemy SLA 99.5%."
+    "Terms": {
+      "title": "Regulamin Świadczenia Usług Drogą Elektroniczną",
+      "effective_date": "Wchodzi w życie: 01.01.2025",
+      "disclaimer": "Dokument stanowi prawnie wiążącą umowę (EULA) pomiędzy Użytkownikiem a Arrio Systems.",
+      "s1_title": "Postanowienia Ogólne",
+      "s1_content": "Niniejszy Regulamin określa zasady korzystania z oprogramowania Arrio dostępnego w modelu Software as a Service (SaaS). Utworzenie konta w systemie jest równoznaczne z akceptacją niniejszych warunków oraz Polityki Prywatności.",
+      "s2_title": "Wymagania Techniczne",
+      "s2_content": "Do poprawnego działania Systemu niezbędne są: \n1. Urządzenie z dostępem do Internetu. \n2. Przeglądarka internetowa wspierająca standard HTML5 i TLS 1.2 (rekomendowane: Chrome, Firefox, Safari, Edge). \n3. Włączona obsługa JavaScript i Cookies.",
+      "s3_title": "Licencja i Prawa Własności",
+      "s3_content": "Usługodawca udziela Klientowi odpłatnej, niewyłącznej, niezbywalnej licencji na korzystanie z Oprogramowania na czas trwania Subskrypcji. Wszelkie prawa autorskie majątkowe do kodu źródłowego, interfejsu i know-how należą wyłącznie do Arrio Systems.",
+      "s4_title": "Płatności i Rozliczenia",
+      "s4_content": "Dostęp do usług jest płatny zgodnie z aktualnym Cennikiem. Opłaty pobierane są z góry w cyklach miesięcznych lub rocznych. Faktury VAT wystawiane są automatycznie w ciągu 7 dni od zaksięgowania wpłaty. Brak płatności skutkuje blokadą konta po 14 dniach.",
+      "s5_title": "Gwarancja Jakości (SLA)",
+      "s5_content": "Gwarantujemy dostępność Systemu na poziomie 99.5% w skali miesiąca. W przypadku niedotrzymania SLA, Klientowi przysługuje przedłużenie abonamentu o 3 dni za każdą godzinę niedostępności ponad limit. Przerwy konserwacyjne (Maintenance) są ogłaszane z wyprzedzeniem.",
+      "s6_title": "Odpowiedzialność i Wyłączenia",
+      "s6_content": "Operator nie ponosi odpowiedzialności za: \n- Szkody wynikłe z udostępnienia hasła osobom trzecim przez Użytkownika. \n- Problemy z łączem internetowym po stronie Użytkownika. \n- Utratę danych spowodowaną siłą wyższą (Force Majeure). Całkowita odpowiedzialność Operatora jest ograniczona do kwoty ostatniego abonamentu.",
+      "s7_title": "Rozwiązanie Umowy",
+      "s7_content": "Umowa może zostać rozwiązana przez Użytkownika w dowolnym momencie poprzez panel klienta, ze skutkiem na koniec opłaconego okresu rozliczeniowego. Usunięcie konta wiąże się z trwałą utratą danych po 30 dniach kwarantanny.",
+      "s8_title": "Reklamacje i Prawo Właściwe",
+      "s8_content": "Wszelkie reklamacje należy zgłaszać na adres support@arrio.app. Czas reakcji wynosi 48h roboczych. W sprawach nieuregulowanych zastosowanie mają przepisy prawa polskiego oraz dyrektywy Unii Europejskiej."
     }
-  }
+}
 }

@@ -28,35 +28,43 @@
   },
   "TargetGroups": {
     "title": "Qui utilise Arrio ?",
-    "subtitle": "Nous ciblons les petites et moyennes institutions qui ont besoin d'outils de niveau « entreprise » à un prix accessible.",
+    "subtitle": "Outils dédiés pour quatre secteurs clés. Top 5 des fonctionnalités pour votre industrie.",
     "groups": {
       "schools": {
-        "title": "Écoles publiques",
-        "desc": "Carnet de notes traditionnel, présence et bulletins.",
-        "f1": "Conformité ministérielle",
-        "f2": "Emplois du temps et remplacements",
-        "f3": "Communication sécurisée"
+        "title": "Écoles Publiques & Privées",
+        "desc": "Écosystème numérique complet. Un carnet de notes qui fait gagner du temps.",
+        "f1": "Carnet de Notes & Présence",
+        "f2": "Emploi du temps & Remplacements",
+        "f3": "Communication Parents Sécurisée",
+        "f4": "Génération de Bulletins",
+        "f5": "Intégrations Ministérielles"
       },
       "languages": {
-        "title": "Écoles de langues",
-        "desc": "Modules dédiés pour professeurs, parents et enfants.",
-        "f1": "Portail étudiant avec tâches",
-        "f2": "Facturation des cours et forfaits",
-        "f3": "Rapports de progrès"
+        "title": "Écoles de Langues",
+        "desc": "Automatisation des inscriptions et paiements. Parfait pour les tuteurs.",
+        "f1": "Zone Étudiant (Matériels)",
+        "f2": "Facturation & Recouvrement",
+        "f3": "Rapports de Progrès",
+        "f4": "Tests de Niveau En Ligne",
+        "f5": "Cours En Ligne (Zoom/Teams)"
       },
       "ngo": {
         "title": "Fondations & ONG",
-        "desc": "Gestion des bénévoles et des projets.",
-        "f1": "Base de données bénévoles",
-        "f2": "Rapports de subventions",
-        "f3": "Consentements & RGPD"
+        "desc": "Gestion de projets, personnes et financements en un seul lieu sûr.",
+        "f1": "Base de Bénévoles",
+        "f2": "Rapports de Subventions",
+        "f3": "RGPD & Consentements",
+        "f4": "Gestion des Dons",
+        "f5": "Inscription aux Événements"
       },
       "companies": {
         "title": "Entreprises & Formation",
-        "desc": "Intégration des employés et formation interne.",
-        "f1": "Parcours de formation",
-        "f2": "Certificats et tests",
-        "f3": "Intégrations SIRH"
+        "desc": "Développement des employés et formation B2B. Parcours professionnels.",
+        "f1": "Onboarding des Employés",
+        "f2": "Certificats avec QR Code",
+        "f3": "Intégrations SIRH (SAP)",
+        "f4": "Matrice de Compétences",
+        "f5": "Budgétisation Formation"
       }
     }
   },
@@ -142,41 +150,71 @@
     "c6": { "title": "Entrepôt (WMS)", "desc": "Suivi simple des stocks et palettes." }
   },
   "Contact": {
-    "title": "Contact",
-    "subtitle": "Nous sommes là pour vous.",
-    "status_title": "Création de structures",
-    "status_desc": "Nous sommes actuellement en train de créer des structures organisationnelles complètes.",
-    "soon": "Contact téléphonique bientôt disponible.",
-    "email_label": "Contact e-mail temporaire :",
-    "btn_back": "Retour"
+    "hero_title": "Parlons de votre projet",
+    "hero_subtitle": "Notre équipe est prête à répondre à toute question concernant la plateforme, la sécurité et le modèle de coopération.",
+    "sales_title": "Département des Ventes",
+    "sales_desc": "Vous voulez implémenter Arrio dans votre école ou entreprise ? Réservez une démo et obtenez une offre.",
+    "support_title": "Support Technique",
+    "support_desc": "Déjà client ? Écrivez-nous concernant la configuration, les bugs ou les suggestions de fonctionnalités.",
+    "partners_title": "Bureau & Partenaires",
+    "partners_desc": "Nous invitons les intégrateurs de systèmes, les éditeurs et les gouvernements locaux à coopérer.",
+    "hours_title": "Heures d'ouverture",
+    "hours_desc": "Nous sommes disponibles les jours ouvrables.",
+    "phone_title": "Hotline",
+    "phone_desc": "Le support téléphonique complet est en cours d'implémentation et sera disponible au T2 2026.",
+    "title": "Centre de Contact",
+    "subtitle": "Votre demande est traitée directement par le service concerné. Nous sommes en pleine croissance.",
+    "status_title": "Expansion des Structures",
+    "status_desc": "Nous mettons actuellement en place des équipes de support dédiées pour l'éducation et la logistique. Veuillez prévoir jusqu'à 24h pour une réponse.",
+    "soon": "Hotline téléphonique bientôt disponible.",
+    "email_label": "Écrivez-nous :",
+    "btn_back": "Retour à l'accueil"
   },
   "Legal": {
-    "privacy_title": "Politique de Confidentialité",
-    "terms_title": "Conditions Générales",
-    "updated": "Dernière mise à jour : Novembre 2025",
-    "sections": {
-      "general": "Généralités",
-      "data": "Données & RGPD",
-      "cookies": "Cookies",
-      "contact": "Contact",
-      "admin_title": "Responsable",
-      "admin_content": "Arrio Systems.",
-      "data_title": "But",
-      "data_content": "Service SaaS.",
-      "security_title": "Sécurité",
-      "security_content": "SSL, AES-256.",
-      "rights_title": "Droits",
-      "rights_content": "Accès, modification.",
-      "cookies_title": "Cookies",
-      "cookies_content": "Utilisés pour le service."
+    "Privacy": {
+      "title": "Politique de Confidentialité",
+      "updated": "Mis à jour : 20.11.2025",
+      "version": "Version 2.1",
+      "footer_note": "Vos données sont en sécurité. Nous utilisons le chiffrement de bout en bout.",
+      "s1_title": "Responsable des Données",
+      "s1_content": "Le responsable des données personnelles est Arrio Systems (UE). Nous traitons les données conformément au Règlement (UE) 2016/679 (RGPD).",
+      "s2_title": "Portée des Données Collectées",
+      "s2_content": "Le système traite les données nécessaires à la fourniture de services éducatifs et logistiques : données d'identification (nom, ID), coordonnées (email, téléphone) et données opérationnelles.",
+      "s3_title": "But du Traitement",
+      "s3_content": "Les données sont traitées pour : \n1. Exécution du contrat de service SaaS. \n2. Assurer la sécurité du compte. \n3. Remplir les obligations légales (ex : facturation).",
+      "s4_title": "Sous-traitants (Processeurs)",
+      "s4_content": "Nous utilisons des fournisseurs d'infrastructure de confiance : Amazon Web Services (hébergement), Stripe (paiements), Vercel (infrastructure web). Tous les serveurs sont situés dans l'Espace Économique Européen (Francfort/Varsovie).",
+      "s5_title": "Droits de l'Utilisateur",
+      "s5_content": "Vous avez le droit : d'accéder à vos données, de les rectifier, de les supprimer (« droit à l'oubli »), de limiter le traitement et de transférer les données à un autre fournisseur.",
+      "s6_title": "Cookies et Analytique",
+      "s6_content": "Nous utilisons des cookies de session essentiels (nécessaires pour la connexion) et analytiques (Google Analytics 4 avec anonymisation IP). Vous pouvez désactiver les cookies dans les paramètres de votre navigateur.",
+      "s7_title": "Période de Conservation",
+      "s7_content": "Les données sont conservées pendant la durée du contrat et après sa résiliation pendant la période requise par les lois fiscales et comptables.",
+      "s8_title": "Contact avec le DPO",
+      "s8_content": "Pour toute question concernant la protection des données personnelles, veuillez contacter notre Délégué à la Protection des Données à : privacy@arrio.app."
     },
-    "terms": {
-      "intro_title": "Intro",
-      "intro_content": "Règles d'utilisation.",
-      "service_title": "Service",
-      "service_content": "Logiciel SaaS.",
-      "resp_title": "Responsabilité",
-      "resp_content": "SLA 99.5%."
-    }
+    "Terms": {
+      "title": "Conditions Générales de Service",
+      "effective_date": "En vigueur : 01.01.2025",
+      "disclaimer": "Ce document constitue un accord juridiquement contraignant entre l'Utilisateur et Arrio Systems.",
+      "s1_title": "Dispositions Générales",
+      "s1_content": "Ces Conditions définissent les règles d'utilisation du service Arrio (ci-après : Système) disponible en modèle SaaS. L'inscription d'un compte implique l'acceptation de ces Conditions.",
+      "s2_title": "Prérequis Techniques",
+      "s2_content": "Pour utiliser le Système, vous avez besoin de : \n1. Un appareil avec accès Internet. \n2. Un navigateur web supportant HTML5 (Chrome, Firefox, Safari, Edge). \n3. Une adresse e-mail active.",
+      "s3_title": "Licence et Droits d'Auteur",
+      "s3_content": "Le Fournisseur accorde à l'Utilisateur une licence payante, non exclusive et non transférable pour utiliser le Système pendant la durée de l'Abonnement. Tous les droits d'auteur appartiennent à Arrio Systems.",
+      "s4_title": "Paiements et Abonnements",
+      "s4_content": "L'accès aux fonctionnalités complètes est payant selon les Tarifs. Les frais sont facturés à l'avance pour la période de facturation. Le non-paiement entraîne la suspension du compte après 14 jours.",
+      "s5_title": "Disponibilité du Service (SLA)",
+      "s5_content": "Nous garantissons une disponibilité du Système de 99.5% par mois. Les pauses techniques sont planifiées la nuit et ne comptent pas comme temps d'arrêt.",
+      "s6_title": "Responsabilité",
+      "s6_content": "L'Opérateur n'est pas responsable des dommages résultant du partage du mot de passe par l'Utilisateur avec des tiers ou des interruptions d'accès Internet côté Utilisateur.",
+      "s7_title": "Résiliation",
+      "s7_content": "L'Utilisateur peut annuler les services à tout moment avec effet à la fin de la période de facturation payée. Le compte peut être supprimé via les paramètres.",
+      "s8_title": "Dispositions Finales",
+      "s8_content": "Les questions non couvertes ici sont régies par le droit de l'Union Européenne. Le tribunal compétent est celui du siège du Fournisseur."
+    },
+    "privacy_title": "Politique de Confidentialité",
+    "terms_title": "Conditions Générales"
   }
 }

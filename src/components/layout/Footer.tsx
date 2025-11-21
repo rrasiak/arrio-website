@@ -4,19 +4,13 @@ import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation"; // Tylko dla logo
 
 export function Footer() {
+  // Pobieramy główne sekcje tłumaczeń
   const tLegal = useTranslations("Legal");
   const tContact = useTranslations("Contact");
   const locale = useLocale();
 
-  // Ta funkcja działa jak wpisanie adresu w pasek przeglądarki i wciśnięcie Enter.
-  // Nie ma prawa nie zadziałać, jeśli pliki istnieją.
-  const forceNavigation = (path: string) => {
-    const url = `/${locale}${path}`;
-    window.location.assign(url);
-  };
-
   return (
-    <footer className="py-12 border-t border-border bg-background/50 backdrop-blur-sm mt-auto relative z-50">
+    <footer className="py-12 border-t border-border bg-background/90 backdrop-blur-xl mt-auto relative z-[100]">
       <div className="container px-4 mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
         
         {/* Lewa strona - Logo */}
@@ -33,29 +27,21 @@ export function Footer() {
           </p>
         </div>
 
-        {/* Prawa strona - Przyciski wymuszające nawigację */}
+        {/* Prawa strona - TWARDE LINKI HTML */}
         <div className="flex flex-wrap justify-center gap-8 text-sm text-muted-foreground font-medium">
            
-           <button 
-             onClick={() => forceNavigation('/contact')}
-             className="hover:text-foreground transition-colors cursor-pointer bg-transparent border-none"
-           >
+           {/* Używamy href z pełną ścieżką językową. To naprawia problem "#" */}
+           <a href={`/${locale}/contact`} className="hover:text-foreground transition-colors cursor-pointer">
              {tContact("title")}
-           </button>
+           </a>
 
-           <button 
-             onClick={() => forceNavigation('/privacy')}
-             className="hover:text-foreground transition-colors cursor-pointer bg-transparent border-none"
-           >
+           <a href={`/${locale}/privacy`} className="hover:text-foreground transition-colors cursor-pointer">
              {tLegal("privacy_title")}
-           </button>
+           </a>
 
-           <button 
-             onClick={() => forceNavigation('/terms')}
-             className="hover:text-foreground transition-colors cursor-pointer bg-transparent border-none"
-           >
+           <a href={`/${locale}/terms`} className="hover:text-foreground transition-colors cursor-pointer">
              {tLegal("terms_title")}
-           </button>
+           </a>
            
         </div>
       </div>

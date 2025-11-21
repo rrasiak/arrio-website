@@ -22,17 +22,16 @@ export default async function Home({
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
+      {/* Nagłówek */}
       <Header />
       
       {/* Klucz 'locale' wymusza odświeżenie przy zmianie języka */}
       <main className="flex-1" key={locale}>
         
-        {/* 1. Hero (Bez scroll reveal - widoczne od razu) */}
+        {/* 1. Hero (Widoczne od razu) */}
         <Hero />
         
-        {/* 2. Standardy Bezpieczeństwa (Zaraz pod Hero) 
-            Używamy 'animate-in' zamiast ScrollReveal, żeby zawsze się ładowało na górze strony
-        */}
+        {/* 2. Standardy Bezpieczeństwa (Bez scrolla - widoczne od razu) */}
         <div className="animate-in fade-in slide-in-from-bottom-4 duration-700 delay-200 fill-mode-forwards">
           <TrustedBy />
         </div>
@@ -79,25 +78,7 @@ export default async function Home({
 
       </main>
       
-      <footer className="py-12 border-t border-border bg-background/50 backdrop-blur-sm">
-        <div className="container px-4 mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="text-center md:text-left">
-            <div className="font-bold text-lg mb-2 flex items-center justify-center md:justify-start gap-2">
-              <div className="h-6 w-6 rounded bg-primary flex items-center justify-center text-[10px] text-primary-foreground font-bold">A</div>
-              Arrio.
-            </div>
-            <p className="text-sm text-muted-foreground">
-              System operacyjny dla nowoczesnych organizacji. <br/>
-              &copy; 2025 Arrio Systems.
-            </p>
-          </div>
-          <div className="flex gap-8 text-sm text-muted-foreground font-medium">
-             <a href="#" className="hover:text-foreground transition-colors">Kontakt</a>
-             <a href="#" className="hover:text-foreground transition-colors">Polityka Prywatności</a>
-             <a href="#" className="hover:text-foreground transition-colors">Regulamin</a>
-          </div>
-        </div>
-      </footer>
+      {/* BRAK STOPKI TUTAJ - JEST ONA W PLIKU LAYOUT.TSX */}
     </div>
   );
 }

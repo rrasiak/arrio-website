@@ -27,36 +27,44 @@
     }
   },
   "TargetGroups": {
-    "title": "How do organizations use Arrio?",
-    "subtitle": "We target small and mid-sized institutions that need 'enterprise' level tools but in an accessible package and price.",
+    "title": "Who uses Arrio?",
+    "subtitle": "Dedicated tools for four key sectors. Top 5 features selected for your industry.",
     "groups": {
       "schools": {
-        "title": "Public Schools",
-        "desc": "Traditional gradebook, attendance, and certificates.",
-        "f1": "Ministry compliance",
-        "f2": "Lesson plans and substitutions",
-        "f3": "Secure communication"
+        "title": "Public & Private Schools",
+        "desc": "Complete digital ecosystem compliant with regulations. A gradebook that saves teachers' time.",
+        "f1": "Electronic Gradebook & Attendance",
+        "f2": "Timetable & Auto-substitutions",
+        "f3": "Secure Parent Communication",
+        "f4": "Report Cards Generation",
+        "f5": "Government System Integrations"
       },
       "languages": {
         "title": "Language Schools",
-        "desc": "Dedicated modules for tutors, parents, and kids.",
-        "f1": "Student portal with tasks",
-        "f2": "Course billing and passes",
-        "f3": "Progress reports for parents"
+        "desc": "Automation of enrollment, payments, and hybrid learning. Perfect for tutors and owners.",
+        "f1": "Student Zone (Materials, Tasks)",
+        "f2": "Billing & Debt Collection",
+        "f3": "Progress Reports (Descriptive)",
+        "f4": "Online Placement Tests",
+        "f5": "Online Lessons (Zoom/Teams)"
       },
       "ngo": {
         "title": "Foundations & NGOs",
-        "desc": "Volunteer and project management.",
-        "f1": "Volunteer database",
-        "f2": "Grant reporting",
-        "f3": "Beneficiary consents & GDPR"
+        "desc": "Project, people, and funding management in one secure place.",
+        "f1": "Volunteer Database & Hours",
+        "f2": "Grant Indicator Reporting",
+        "f3": "GDPR & Image Consents",
+        "f4": "Donation & Fundraising Mgmt",
+        "f5": "Event Registration"
       },
       "companies": {
-        "title": "Companies & L&D",
-        "desc": "Employee onboarding and internal training.",
-        "f1": "Training paths",
-        "f2": "Certificates and tests",
-        "f3": "HRIS Integrations"
+        "title": "Training Companies & L&D",
+        "desc": "Employee development and B2B training sales. Professional career paths.",
+        "f1": "Employee Onboarding Paths",
+        "f2": "Certificates with QR Codes",
+        "f3": "HRIS Integrations (SAP/Workday)",
+        "f4": "Competence Matrix (Skill Matrix)",
+        "f5": "Training Budgeting"
       }
     }
   },
@@ -82,16 +90,16 @@
     "feature3": "Quick Contact with Staff/Tutors",
     "btn_ios": "Download for iOS",
     "btn_android": "Get on Android",
-  "Mockup": {
-        "header_hi": "Good Morning",
-        "header_title": "Your Progress",
-        "notif_title": "New Grade",
-        "notif_desc": "Math: A (Exam)",
-        "tasks_title": "Upcoming Tasks",
-        "task1_title": "History: Presentation",
-        "task1_time": "Tomorrow, 8:00 AM",
+    "Mockup": {
+        "header_hi": "Good morning",
+        "header_title": "Your Dashboard",
+        "notif_title": "New message",
+        "notif_desc": "New grade: Math (A)",
+        "tasks_title": "Today's tasks",
+        "task1_title": "History: Essay",
+        "task1_time": "Due: 2:00 PM",
         "task2_title": "English: Vocabulary",
-        "task2_time": "Wednesday, 10:30 AM"
+        "task2_time": "Online • 3:30 PM"
     }
   },
   "Pricing": {
@@ -123,13 +131,12 @@
     "q5": { "q": "Pricing model?", "a": "SaaS subscription, discounts for NGOs." },
     "cta": "Ask your own question"
   },
- "CTA": {
+  "CTA": {
     "title": "Ready for digital transformation?",
     "subtitle": "Join organizations that switched from hundreds of Excel sheets to one system.",
     "btn_demo": "Book free demo",
     "btn_contact": "Contact us",
     "note": "No credit card required. 14 days free."
-  }
   },
   "Roadmap": {
     "label": "Logistics Modules (Q2 2026)",
@@ -143,41 +150,72 @@
     "c6": { "title": "Warehouse (WMS)", "desc": "Simple stock and pallet tracking." }
   },
   "Contact": {
+    "hero_title": "Let's Talk Business",
+    "hero_subtitle": "Our team is ready to answer any questions regarding the platform, security, and cooperation model.",
+    "sales_title": "Sales Department",
+    "sales_desc": "Want to implement Arrio in your school or company? Book a demo and get an offer for institutions.",
+    "support_title": "Technical Support",
+    "support_desc": "Already a client? Write to us regarding configuration, bugs, or feature requests.",
+    "partners_title": "Office & Partners",
+    "partners_desc": "We invite system integrators, publishers, and local governments to cooperate.",
+    "hours_title": "Office Hours",
+    "hours_desc": "We are available on business days.",
+    "phone_title": "Hotline",
+    "phone_desc": "Full phone support is currently being implemented and will be available in Q2 2026.",
     "title": "Contact Us",
     "subtitle": "We are here for you.",
     "status_title": "Building Structures",
     "status_desc": "We are currently establishing full support structures.",
     "soon": "Full contact details coming soon.",
-    "email_label": "Temporary email:",
+    "email_label": "Email:",
     "btn_back": "Back to Home"
   },
-  "Legal": {
+ "Legal": {
     "privacy_title": "Privacy Policy",
     "terms_title": "Terms of Service",
-    "updated": "Last updated: November 2025",
-    "sections": {
-      "general": "General Provisions",
-      "data": "Personal Data & GDPR",
-      "cookies": "Cookies",
-      "contact": "Contact",
-      "admin_title": "Data Controller",
-      "admin_content": "Arrio Systems is the controller.",
-      "data_title": "Processing Purpose",
-      "data_content": "SaaS service delivery.",
-      "security_title": "Security",
-      "security_content": "SSL and AES-256 encryption.",
-      "rights_title": "Rights",
-      "rights_content": "Access, edit, delete data.",
-      "cookies_title": "Cookies",
-      "cookies_content": "We use cookies for service operation."
+    "updated": "Last updated: November 21, 2025",
+    "Privacy": {
+      "title": "Privacy Policy",
+      "updated": "Document Version: 2.0",
+      "version": "Effective from: 21.11.2025",
+      "footer_note": "Your data is protected by TLS 1.3 encryption and stored within the EEA.",
+      "s1_title": "Data Controller",
+      "s1_content": "The controller of your personal data is Arrio Systems based in the EU (Poland). We process data in accordance with Regulation (EU) 2016/679 (GDPR) and applicable local laws.",
+      "s2_title": "Scope and Purpose",
+      "s2_content": "We process data necessary to provide the SaaS service: \n1. Registration Data (Name, Email, Organization) – for account creation. \n2. Operational Data (Grades, Routes, Orders) – to provide system functionality. \n3. Payment Data – for billing purposes (processed by secure third-party providers).",
+      "s3_title": "Legal Basis",
+      "s3_content": "We process your data based on: \n- Art. 6(1)(b) GDPR (contract performance). \n- Art. 6(1)(c) GDPR (legal obligation, e.g., tax). \n- Art. 6(1)(f) GDPR (legitimate interest, e.g., security).",
+      "s4_title": "Data Processors",
+      "s4_content": "We entrust data processing to trusted partners compliant with GDPR: \n- Amazon Web Services (hosting, Frankfurt). \n- Stripe (payments). \n- Vercel (web infrastructure). \nWe do not sell your data to third parties.",
+      "s5_title": "User Rights",
+      "s5_content": "You have the right to: \n- Access your data. \n- Rectify or delete it ('right to be forgotten'). \n- Restrict processing. \n- Data portability (export to CSV/XML). \n- Lodge a complaint with the supervisory authority.",
+      "s6_title": "Cookies Policy",
+      "s6_content": "The site uses Cookies for: \n1. Essential purposes (session maintenance, security). \n2. Analytical purposes (anonymous Google Analytics 4 stats). \nYou can manage consents in your browser settings.",
+      "s7_title": "Data Retention",
+      "s7_content": "Personal data is stored for the duration of the service agreement. After termination, data is archived for the period required by tax laws (5 years) or until claims expire.",
+      "s8_title": "Contact DPO",
+      "s8_content": "We have appointed a Data Protection Officer (DPO). You can contact them regarding any privacy matters at: privacy@arrio.app."
     },
-    "terms": {
-      "intro_title": "Introduction",
-      "intro_content": "Rules of use.",
-      "service_title": "Services",
-      "service_content": "SaaS software provision.",
-      "resp_title": "Liability",
-      "resp_content": "99.5% SLA guarantee."
+    "Terms": {
+      "title": "Terms of Service (SaaS Agreement)",
+      "effective_date": "Effective: 01.01.2025",
+      "disclaimer": "This document constitutes a legally binding agreement (EULA) between the User and Arrio Systems.",
+      "s1_title": "General Provisions",
+      "s1_content": "These Terms define the rules for using the Arrio software available in the SaaS model. Creating an account implies full acceptance of these Terms and the Privacy Policy.",
+      "s2_title": "Technical Requirements",
+      "s2_content": "To use the System, you need: \n1. A device with Internet access. \n2. A modern web browser supporting HTML5 and TLS 1.2 (Chrome, Firefox, Safari, Edge). \n3. Enabled JavaScript and Cookies.",
+      "s3_title": "License and IP Rights",
+      "s3_content": "The Provider grants the Customer a paid, non-exclusive, non-transferable license to use the System for the Subscription period. All intellectual property rights belong exclusively to Arrio Systems.",
+      "s4_title": "Payments and Billing",
+      "s4_content": "Access is paid according to the current Pricing. Fees are charged in advance (monthly/yearly). Invoices are issued automatically within 7 days. Failure to pay results in account suspension after 14 days.",
+      "s5_title": "Service Level Agreement (SLA)",
+      "s5_content": "We guarantee 99.5% monthly System availability. If we fail to meet this, you are eligible for a subscription extension. Planned maintenance is conducted during night hours.",
+      "s6_title": "Liability and Indemnity",
+      "s6_content": "The Operator is not liable for: \n- Damages resulting from password sharing by the User. \n- Internet connection issues on the User's side. \n- Data loss caused by Force Majeure. Liability is limited to the amount of the last subscription fee.",
+      "s7_title": "Termination",
+      "s7_content": "You may cancel the service at any time via the dashboard, effective at the end of the paid billing period. Account deletion results in permanent data loss after a 30-day grace period.",
+      "s8_title": "Governing Law",
+      "s8_content": "Any disputes shall be resolved under EU law and the laws of Poland. The competent court is the one having jurisdiction over the Provider's registered seat."
     }
-  }
+}
 }

@@ -28,35 +28,43 @@
   },
   "TargetGroups": {
     "title": "Chi usa Arrio?",
-    "subtitle": "Ci rivolgiamo a piccole e medie istituzioni che necessitano di strumenti 'enterprise' ma a un prezzo accessibile.",
+    "subtitle": "Strumenti dedicati per quattro settori chiave. Top 5 funzionalità per la tua industria.",
     "groups": {
       "schools": {
-        "title": "Scuole Pubbliche",
-        "desc": "Registro tradizionale, presenze e pagelle.",
-        "f1": "Conformità ministeriale",
-        "f2": "Orari e supplenze",
-        "f3": "Comunicazione sicura"
+        "title": "Scuole Pubbliche e Private",
+        "desc": "Ecosistema digitale completo. Un registro che fa risparmiare tempo ai docenti.",
+        "f1": "Registro Elettronico & Presenze",
+        "f2": "Orario & Sostituzioni",
+        "f3": "Comunicazione Sicura Genitori",
+        "f4": "Generazione Pagelle",
+        "f5": "Integrazioni Ministeriali"
       },
       "languages": {
         "title": "Scuole di Lingue",
-        "desc": "Moduli dedicati per tutor, genitori e bambini.",
-        "f1": "Portale studente con compiti",
-        "f2": "Fatturazione corsi e pass",
-        "f3": "Report progressi per genitori"
+        "desc": "Automazione iscrizioni e pagamenti. Perfetto per i tutor.",
+        "f1": "Area Studenti (Materiali)",
+        "f2": "Fatturazione & Recupero Crediti",
+        "f3": "Report dei Progressi",
+        "f4": "Test di Livello Online",
+        "f5": "Lezioni Online (Zoom/Teams)"
       },
       "ngo": {
         "title": "Fondazioni e ONG",
-        "desc": "Gestione volontari e progetti.",
-        "f1": "Database volontari",
-        "f2": "Report sovvenzioni",
-        "f3": "Consensi e GDPR beneficiari"
+        "desc": "Gestione progetti, persone e fondi in un unico posto sicuro.",
+        "f1": "Database Volontari",
+        "f2": "Rendicontazione Sovvenzioni",
+        "f3": "GDPR & Consensi",
+        "f4": "Gestione Donazioni",
+        "f5": "Registrazione Eventi"
       },
       "companies": {
-        "title": "Aziende e L&D",
-        "desc": "Onboarding dipendenti e formazione interna.",
-        "f1": "Percorsi formativi",
-        "f2": "Certificati e test",
-        "f3": "Integrazioni HRIS"
+        "title": "Aziende e Formazione",
+        "desc": "Sviluppo dipendenti e formazione B2B. Percorsi di carriera professionali.",
+        "f1": "Onboarding Dipendenti",
+        "f2": "Certificati con Codice QR",
+        "f3": "Integrazioni HRIS (SAP)",
+        "f4": "Matrice Competenze",
+        "f5": "Budget Formazione"
       }
     }
   },
@@ -132,7 +140,7 @@
   },
   "Roadmap": {
     "label": "Moduli Logistici (Q2 2026)",
-    "title": "Arrio per Trasporti",
+    "title": "Arrio per Trasporti e Spedizioni",
     "subtitle": "Sistema operativo completo per aziende di trasporto. Dalla pianificazione PDF allo scarico.",
     "c1": { "title": "Mappa Flotta GPS", "desc": "Tracciamento veicoli live e storico percorsi." },
     "c2": { "title": "Pianificatore Ordini", "desc": "Import PDF e assegnazione autisti." },
@@ -142,41 +150,72 @@
     "c6": { "title": "Magazzino (WMS)", "desc": "Semplice tracciamento stock e pallet." }
   },
   "Contact": {
-    "title": "Contatti",
-    "subtitle": "Siamo qui per te.",
-    "status_title": "Creazione strutture",
-    "status_desc": "Attualmente stiamo creando le strutture organizzative complete e i team di supporto.",
-    "soon": "Contatto telefonico e ufficio presto disponibili.",
-    "email_label": "Contatto email temporaneo:",
-    "btn_back": "Indietro"
+    "hero_title": "Parliamo di implementazione",
+    "hero_subtitle": "Il nostro team è pronto a rispondere a qualsiasi domanda sulla piattaforma, sicurezza e cooperazione.",
+    "sales_title": "Reparto Vendite",
+    "sales_desc": "Vuoi implementare Arrio nella tua scuola o azienda? Prenota una demo e ricevi un'offerta.",
+    "support_title": "Supporto Tecnico",
+    "support_desc": "Già cliente? Scrivici per configurazione, bug o idee.",
+    "partners_title": "Ufficio e Partner",
+    "partners_desc": "Invitiamo integratori di sistemi, editori e governi locali a collaborare.",
+    "hours_title": "Orari d'ufficio",
+    "hours_desc": "Siamo disponibili nei giorni feriali.",
+    "phone_title": "Hotline",
+    "phone_desc": "Il supporto telefonico completo sarà attivo nel Q2 2026.",
+    "title": "Centro Contatti",
+    "subtitle": "La tua richiesta va direttamente al team competente. Stiamo crescendo.",
+    "status_title": "Espansione Strutture",
+    "status_desc": "Stiamo costruendo team di supporto dedicati per istruzione e logistica. Risposta entro 24h.",
+    "soon": "Hotline telefonica presto disponibile.",
+    "email_label": "Scrivici:",
+    "btn_back": "Torna alla home"
   },
   "Legal": {
-    "privacy_title": "Privacy Policy",
-    "terms_title": "Termini e Condizioni",
-    "updated": "Ultimo aggiornamento: Novembre 2025",
-    "sections": {
-      "general": "Disposizioni generali",
-      "data": "Dati personali & GDPR",
-      "cookies": "Cookie",
-      "contact": "Contatti",
-      "admin_title": "Titolare",
-      "admin_content": "Arrio Systems.",
-      "data_title": "Scopo",
-      "data_content": "SaaS.",
-      "security_title": "Sicurezza",
-      "security_content": "SSL, AES.",
-      "rights_title": "Diritti",
-      "rights_content": "Accesso, cancellazione.",
-      "cookies_title": "Cookies",
-      "cookies_content": "Uso cookies."
+    "privacy_title": "Informativa sulla Privacy",
+    "terms_title": "Termini di Servizio",
+    "updated": "Aggiornato: 21 Novembre 2025",
+    "Privacy": {
+      "title": "Informativa sulla Privacy",
+      "updated": "Versione documento: 2.0",
+      "version": "In vigore dal: 21.11.2025",
+      "footer_note": "Dati protetti da crittografia TLS 1.3.",
+      "s1_title": "Titolare del Trattamento",
+      "s1_content": "Il titolare è Arrio Systems (UE). Trattiamo i dati in conformità con il Regolamento (UE) 2016/679 (GDPR).",
+      "s2_title": "Ambito e Finalità",
+      "s2_content": "Trattiamo i dati necessari per il servizio SaaS: \n1. Dati di registrazione (Nome, Email). \n2. Dati operativi (Voti, Logistica). \n3. Dati di pagamento.",
+      "s3_title": "Base Giuridica",
+      "s3_content": "Il trattamento si basa su: \n- Art. 6.1.b GDPR (contratto). \n- Art. 6.1.c GDPR (obbligo legale). \n- Art. 6.1.f GDPR (legittimo interesse).",
+      "s4_title": "Responsabili del Trattamento",
+      "s4_content": "Utilizziamo partner fidati: AWS (Francoforte), Stripe, Vercel. I server sono nel SEE.",
+      "s5_title": "Diritti dell'Utente",
+      "s5_content": "Hai diritto di: accesso, rettifica, cancellazione ('diritto all'oblio'), limitazione e portabilità dei dati.",
+      "s6_title": "Cookie",
+      "s6_content": "Utilizziamo cookie tecnici (sessione) e analitici (GA4). Puoi gestirli nelle impostazioni del browser.",
+      "s7_title": "Conservazione",
+      "s7_content": "I dati sono conservati per la durata del contratto e successivamente secondo gli obblighi di legge.",
+      "s8_title": "Contatto DPO",
+      "s8_content": "Per questioni di privacy, contatta il nostro DPO: privacy@arrio.app."
     },
-    "terms": {
-      "intro_title": "Intro",
-      "intro_content": "Regole.",
-      "service_title": "Servizio",
-      "service_content": "Software SaaS.",
-      "resp_title": "Responsabilità",
-      "resp_content": "SLA 99.5%."
+    "Terms": {
+      "title": "Termini e Condizioni (SaaS)",
+      "effective_date": "Dal: 01.01.2025",
+      "disclaimer": "Accordo legalmente vincolante.",
+      "s1_title": "Disposizioni Generali",
+      "s1_content": "Questi termini regolano l'uso di Arrio. La registrazione implica l'accettazione completa.",
+      "s2_title": "Requisiti Tecnici",
+      "s2_content": "Necessari: \n1. Connessione Internet. \n2. Browser moderno. \n3. Email attiva.",
+      "s3_title": "Licenza",
+      "s3_content": "Concediamo una licenza non esclusiva per la durata dell'abbonamento. Proprietà intellettuale riservata.",
+      "s4_title": "Pagamenti",
+      "s4_content": "Servizio a pagamento secondo Listino. Pagamento anticipato. Sospensione dopo 14 giorni di mancato pagamento.",
+      "s5_title": "Livello di Servizio (SLA)",
+      "s5_content": "Garantiamo il 99.5% di uptime mensile. Manutenzione programmata di notte.",
+      "s6_title": "Responsabilità",
+      "s6_content": "L'operatore non risponde per danni da uso improprio o condivisione password.",
+      "s7_title": "Recesso",
+      "s7_content": "Puoi disdire in qualsiasi momento con effetto a fine periodo.",
+      "s8_title": "Legge Applicabile",
+      "s8_content": "Si applica il diritto dell'Unione Europea."
     }
-  }
+}
 }

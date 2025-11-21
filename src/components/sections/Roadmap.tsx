@@ -18,60 +18,67 @@ export function Roadmap() {
   const cards = ["c1", "c2", "c3", "c4", "c5", "c6"];
 
   return (
-    <section className="py-32 bg-black text-white relative overflow-hidden" id="roadmap">
+    <section 
+      className="py-24 relative overflow-hidden transition-colors duration-300 bg-slate-50 dark:bg-black" 
+      id="roadmap"
+    >
       
-      {/* Subtelna siatka w tle tylko dla tej sekcji */}
-      <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-10 pointer-events-none" />
+      {/* Tło dekoracyjne (Siatka) - dopasowane do trybu */}
+      <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-5 dark:opacity-10 pointer-events-none" />
+      
+      {/* Glow (Poświata) */}
+      <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-blue-500/20 blur-[120px] rounded-full pointer-events-none" />
 
-      <div className="container px-4 mx-auto max-w-5xl relative z-10">
+      <div className="container px-4 mx-auto max-w-6xl relative z-10">
         
-        {/* NAGŁÓWEK Z ANIMACJĄ */}
-        <div className="flex flex-col items-center text-center mb-24 relative">
+        {/* NAGŁÓWEK */}
+        <div className="flex flex-col items-center text-center mb-20">
           
-          {/* Animacja w tle nagłówka ("Ciekawa ale prosta") */}
-          <div className="absolute -top-10 left-1/2 -translate-x-1/2 w-32 h-32 bg-blue-500/30 blur-[60px] rounded-full animate-pulse pointer-events-none" />
-          
-          <span className="text-xs font-mono text-blue-400 uppercase tracking-[0.2em] mb-4 relative z-10">
+          {/* Badge */}
+          <span className="inline-block py-1 px-3 rounded-full border border-blue-200 bg-blue-50 text-blue-600 dark:border-white/20 dark:bg-white/5 dark:text-blue-400 text-xs font-mono uppercase tracking-widest mb-6">
             {t("label")}
           </span>
           
-          <h2 className="text-3xl md:text-4xl font-bold relative z-10 bg-clip-text text-transparent bg-gradient-to-b from-white to-white/60">
+          {/* Tytuł */}
+          <h2 className="text-3xl md:text-5xl font-bold mb-6 tracking-tight text-slate-900 dark:text-white">
             {t("title")}
           </h2>
           
-          <p className="max-w-xl mx-auto text-sm text-slate-400 mt-4 leading-relaxed relative z-10">
+          {/* Opis */}
+          <p className="max-w-2xl mx-auto text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
             {t("subtitle")}
           </p>
         </div>
 
-        {/* GRID 3x2 */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-white/10 border border-white/10 rounded-2xl overflow-hidden shadow-2xl">
-          {cards.map((key, index) => {
+        {/* GRID (Siatka kafelków) */}
+        {/* Mobile: 1 kolumna, Tablet: 2, Desktop: 3 */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {cards.map((key) => {
             // @ts-ignore
             const Icon = CARD_ICONS[key];
             return (
               <div 
                 key={key} 
                 className={cn(
-                  "group relative p-8 bg-black hover:bg-slate-900/50 transition-colors duration-300",
-                  // Dodajemy subtelne linie podziału
-                  "outline outline-1 outline-white/5"
+                  "group relative p-8 rounded-3xl transition-all duration-300",
+                  // Style dla Light Mode (Białe karty, cień)
+                  "bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1",
+                  // Style dla Dark Mode (Ciemne karty, glow)
+                  "dark:bg-white/5 dark:border-white/10 dark:hover:bg-white/10"
                 )}
               >
-                {/* Hover Gradient */}
-                <div className="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-
-                <div className="relative z-10">
-                  <div className="mb-5 inline-flex p-3 rounded-lg bg-white/5 text-slate-300 group-hover:text-blue-400 group-hover:bg-blue-500/10 transition-colors">
-                    <Icon className="h-6 w-6" />
-                  </div>
-                  <h3 className="text-base font-semibold text-white mb-2">
-                    {t(`${key}.title`)}
-                  </h3>
-                  <p className="text-sm text-slate-500 leading-relaxed group-hover:text-slate-400 transition-colors">
-                    {t(`${key}.desc`)}
-                  </p>
+                {/* Ikona */}
+                <div className="mb-6 inline-flex p-4 rounded-2xl bg-blue-50 text-blue-600 dark:bg-blue-500/10 dark:text-blue-400 group-hover:scale-110 transition-transform duration-300">
+                  <Icon className="h-8 w-8" />
                 </div>
+                
+                {/* Tekst */}
+                <h3 className="text-xl font-bold mb-3 text-slate-900 dark:text-white">
+                    {t(`${key}.title`)}
+                </h3>
+                <p className="text-base text-slate-600 dark:text-slate-400 leading-relaxed">
+                    {t(`${key}.desc`)}
+                </p>
               </div>
             );
           })}
